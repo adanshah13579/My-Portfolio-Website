@@ -1,0 +1,221 @@
+@import "tailwindcss";
+
+:root {
+  /* Deep navy-black with the logo's gold & silver */
+  --bg: #05070d;
+  --surface: #0b1020;
+  --surface-2: #121a30;
+  --line: rgb(148 163 200 / 0.13);
+  --line-strong: rgb(231 189 82 / 0.32);
+  --ink: #f4f6fb;
+  --silver: #cbd3e2;
+  --muted: #95a1b9;
+  --accent: #e7bd52;
+  --accent-bright: #f6d67e;
+  --accent-ink: #0c0902;
+  --blue: #5b7cfa;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-silver: var(--silver);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+
+  --font-sans: "Geist Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --color-blue: var(--blue);
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+}
+
+html {
+  background: var(--bg);
+  color: var(--ink);
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  font-family: var(--font-sans);
+  /* soft aurora glow behind the whole site */
+  background:
+    radial-gradient(900px 600px at 12% -8%, rgb(231 189 82 / 0.10), transparent 60%),
+    radial-gradient(800px 600px at 100% 12%, rgb(91 124 250 / 0.12), transparent 60%),
+    var(--bg);
+  background-attachment: fixed;
+  line-height: 1.6;
+  letter-spacing: -0.005em;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+::selection {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Section label — clean readable small caps */
+.label {
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--silver);
+}
+
+/* Metallic gold-silver gradient text accent matching Shah logo */
+.gold-gradient {
+  background: linear-gradient(120deg, #f8dd92 0%, #e2ae3c 45%, #dfe4ee 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.btn {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  border-radius: 999px;
+  padding: 0 1.4rem;
+  font-size: 0.94rem;
+  font-weight: 600;
+  transition: transform 0.2s ease, background-color 0.2s, color 0.2s, border-color 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.btn:active {
+  transform: scale(0.97);
+}
+.btn-accent {
+  background: linear-gradient(135deg, #f0cc68 0%, #d4a332 100%);
+  color: var(--accent-ink);
+  box-shadow: 0 4px 22px -4px rgb(226 185 75 / 0.32);
+}
+.btn-ghost {
+  border: 1px solid rgb(206 212 224 / 0.22);
+  color: var(--ink);
+}
+@media (hover: hover) {
+  .btn-accent:hover {
+    background: linear-gradient(135deg, #f7dc88 0%, #e2b545 100%);
+    box-shadow: 0 6px 26px -3px rgb(226 185 75 / 0.45);
+  }
+  .btn-ghost:hover {
+    border-color: var(--accent);
+    color: var(--accent-bright);
+  }
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: rgb(255 255 255 / 0.02);
+  padding: 0.22rem 0.7rem;
+  font-size: 0.76rem;
+  color: var(--silver);
+  white-space: nowrap;
+}
+
+.card {
+  background: linear-gradient(180deg, rgb(20 28 50 / 0.62) 0%, rgb(10 14 28 / 0.78) 100%);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  backdrop-filter: blur(10px);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.04);
+}
+/* glowing gold edge on hover */
+.card-glow {
+  transition: border-color 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+@media (hover: hover) {
+  .card-glow:hover {
+    border-color: var(--line-strong);
+    transform: translateY(-4px);
+    box-shadow: 0 24px 60px -30px rgb(231 189 82 / 0.35), inset 0 1px 0 rgb(255 255 255 / 0.06);
+  }
+}
+
+/* orbiting tech icons in the hero */
+@keyframes orbit {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes orbit-rev {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+.orbit {
+  animation: orbit var(--dur, 40s) linear infinite;
+}
+.orbit-rev {
+  animation: orbit-rev var(--dur, 40s) linear infinite;
+}
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+.marquee {
+  animation: marquee var(--dur, 40s) linear infinite;
+}
+.marquee-rev {
+  animation: marquee var(--dur, 40s) linear infinite reverse;
+}
+.pause-hover:hover .marquee,
+.pause-hover:hover .marquee-rev {
+  animation-play-state: paused;
+}
+
+/* faint gold/silver circuit grid behind the hero */
+.grid-bg {
+  background-image:
+    linear-gradient(to right, rgb(231 189 82 / 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(148 163 200 / 0.05) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(ellipse 72% 62% at 50% 30%, #000 28%, transparent 76%);
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgb(226 185 75 / 0.6);
+  }
+  50% {
+    box-shadow: 0 0 0 7px rgb(226 185 75 / 0);
+  }
+}
+.live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--accent);
+  animation: pulse-dot 2.2s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,40 +1,25 @@
-# My Portfolio Website
+# Shah Software Agency
 
-A professional portfolio website showcasing the work of Adan Shah, Frontend Engineer with full-stack experience.
+Official website for **Shah Software Agency** — custom web platforms, iOS & Android mobile apps, multi-vendor marketplaces, and enterprise ERP systems.
 
-## Features
+- **Contact / WhatsApp:** `0315 8260527` (`+92 315 8260527`)
+- **Stack:** Next.js 16 (Static Export), React 19, TypeScript, Tailwind CSS v4, Cloudinary CDN
 
-- **Responsive Design**: Mobile-first approach with Bootstrap 5.3.3
-- **Modern UI**: Dark theme with Material UI components
-- **Portfolio Showcase**: Filterable project gallery with detailed views
-- **Performance Optimized**: Lazy loading, deferred scripts, and efficient resource management
-- **SEO Friendly**: Proper meta tags, semantic HTML, and alt attributes
+## Local Development & Studio Mode
 
-## Technologies
+```bash
+npm install
+npm run dev
+```
 
-- HTML5
-- CSS3 / Bootstrap 5.3.3
-- JavaScript / ES6+
-- AOS (Animate On Scroll)
-- Swiper.js (Carousels)
-- GLightbox (Image Gallery)
-- Isotope.js (Filtering)
+Running `npm run dev` launches both Next.js and the Local Studio API (`http://127.0.0.1:3099`), allowing you to:
+- Attach **Cloudinary** once (saved locally to gitignored `.env.local`) and upload project screenshots directly to Cloudinary CDN (`f_auto,q_auto`) without storing heavy images in the repo.
+- Add or update live project links and create new projects directly in `src/data/projects.json`.
 
-## Performance Optimizations
+## Production Static Build
 
-✅ **Lazy Loading**: All images use `loading="lazy"` attribute except for above-the-fold content  
-✅ **Deferred Scripts**: Non-critical scripts load with `defer` attribute  
-✅ **SEO Optimization**: Comprehensive meta tags and alt attributes  
-✅ **Clean Code**: Removed unused/commented code  
-✅ **Proper Semantic HTML**: Improved accessibility and SEO
+```bash
+npm run build
+```
 
-## Contact
-
-- **Email**: adanshah13579@gmail.com
-- **Phone**: +92 3255246937
-- **Location**: Karachi, Pakistan
-- **LinkedIn**: [syed-adan-murad-shah-16925a279](https://www.linkedin.com/in/syed-adan-murad-shah-16925a279)
-
-## License
-
-Template by BootstrapMade - iPortfolio
+Generates a fast static website in `out/` ready for Netlify or any static host (with all Local Studio edit controls automatically stripped for public visitors).
