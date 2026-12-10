@@ -1,4 +1,8 @@
+"use client";
+
+import { useRef } from "react";
 import { reviews, type Review } from "@/lib/profile";
+import { ArrowLeft, ArrowRight } from "./Icons";
 import Reveal from "./Reveal";
 import SectionHead from "./SectionHead";
 
@@ -23,13 +27,21 @@ function Stars({ rating }: { rating: number }) {
 }
 
 export default function Testimonials() {
+  const track = useRef<HTMLDivElement>(null);
+  const scroll = (dir: 1 | -1) => {
+    const el = track.current;
+    if (!el) return;
+    const card = el.querySelector("figure");
+    el.scrollBy({ left: dir * ((card?.clientWidth ?? 360) + 20), behavior: "smooth" });
+  };
+
   return (
     <section id="reviews" aria-labelledby="reviews-title" className="scroll-mt-20 py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
           <SectionHead
             id="reviews-title"
-            index="01"
+            index="03"
             label="Client Reviews"
             title={
               <>
@@ -38,18 +50,29 @@ export default function Testimonials() {
             }
             sub="Verified feedback from international clients across web, mobile and full-stack deliveries."
           />
-          <Reveal className="flex flex-wrap gap-2">
+          <Reveal className="flex flex-wrap items-center gap-2">
             {(["Direct", "Fiverr", "Freelancer"] as const).map((p) => (
               <span key={p} className={`rounded-full border px-3.5 py-1.5 text-sm font-semibold ${platformStyle[p]}`}>
                 {p}
               </span>
             ))}
+            <span className="ml-2 flex gap-2">
+              <button type="button" onClick={() => scroll(-1)} aria-label="Previous reviews" className="grid h-11 w-11 cursor-pointer place-items-center rounded-full border border-line transition-colors hover:border-accent hover:text-accent">
+                <ArrowLeft width={18} height={18} />
+              </button>
+              <button type="button" onClick={() => scroll(1)} aria-label="Next reviews" className="grid h-11 w-11 cursor-pointer place-items-center rounded-full border border-line transition-colors hover:border-accent hover:text-accent">
+                <ArrowRight width={18} height={18} />
+              </button>
+            </span>
           </Reveal>
         </div>
 
-        <div className="mt-12 grid grid-cols-[minmax(0,1fr)] gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div
+          ref={track}
+          className="no-scrollbar -mx-5 mt-12 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth px-5 pb-4 sm:-mx-8 sm:px-8 [scroll-padding-inline:1.25rem] sm:[scroll-padding-inline:2rem]"
+        >
           {reviews.map((r, i) => (
-            <Reveal key={i} delay={0.05 * i} className="h-full">
+            <Reveal key={i} delay={0.05 * i} className="w-[86%] shrink-0 snap-start sm:w-[calc(50%-0.625rem)] lg:w-[calc(33.333%-0.84rem)]">
               <figure className="card card-glow relative flex h-full flex-col p-6">
                 <svg aria-hidden width="38" height="38" viewBox="0 0 24 24" className="absolute top-5 right-5 text-accent/15" fill="currentColor">
                   <path d="M4 17.5V12c0-3.6 1.8-6 5.3-7l.7 1.6C8 7.4 7.2 8.8 7.1 10.5H10v7H4Zm10 0V12c0-3.6 1.8-6 5.3-7l.7 1.6c-2 .8-2.8 2.2-2.9 3.9H20v7h-6Z" />

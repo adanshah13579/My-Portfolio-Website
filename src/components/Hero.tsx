@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { profile } from "@/lib/profile";
 import type { TechKey } from "@/lib/tech-icons";
 import { ArrowRight, WhatsApp } from "./Icons";
@@ -54,9 +55,9 @@ export default function Hero() {
               <a href={profile.whatsapp} target="_blank" rel="noopener noreferrer" className="btn btn-accent">
                 <WhatsApp /> Start your project
               </a>
-              <a href="#work" className="btn btn-ghost">
+              <Link href="/work/" className="btn btn-ghost">
                 See our work <ArrowRight />
-              </a>
+              </Link>
             </div>
           </Reveal>
           <Reveal delay={0.2}>

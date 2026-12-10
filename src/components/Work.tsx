@@ -13,7 +13,7 @@ import SectionHead from "./SectionHead";
 
 type Filter = (typeof categories)[number]["id"];
 
-export default function Work() {
+export default function Work({ heading = true }: { heading?: boolean }) {
   const [items, setItems] = useState<Project[]>(initialProjects);
   const [filter, setFilter] = useState<Filter>("all");
   const [editing, setEditing] = useState<Project | null | undefined>(undefined);
@@ -47,11 +47,11 @@ export default function Work() {
   const list = filterList(filter);
 
   return (
-    <section id="work" aria-labelledby="work-title" className="scroll-mt-20 py-20 sm:py-28">
+    <section id="work" aria-labelledby={heading ? "work-title" : undefined} aria-label={heading ? undefined : "All projects"} className={`scroll-mt-20 ${heading ? "py-20 sm:py-28" : "pt-6 pb-20 sm:pb-28"}`}>
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="flex flex-col gap-8">
           <div className="flex flex-wrap items-end justify-between gap-6">
-            <SectionHead
+            {heading && <SectionHead
               id="work-title"
               index="02"
               label="Delivered Projects"
@@ -61,7 +61,7 @@ export default function Work() {
                 </>
               }
               sub="Lightweight previews and direct store or live web links — built to load fast without heavy image galleries."
-            />
+            />}
 
             {IS_DEV && (
               <button

@@ -43,7 +43,7 @@ export default function CaseStudyView({
         <Reveal>
           <div className="flex flex-wrap items-center justify-between gap-4">
             <Link
-              href="/#work"
+              href="/work/"
               className="inline-flex items-center gap-2 text-sm text-muted hover:text-ink"
             >
               <ArrowLeft width={16} height={16} /> All projects
@@ -269,7 +269,7 @@ export default function CaseStudyView({
           }}
           onDeleted={() => {
             setEditing(false);
-            router.push("/#work");
+            router.push("/work/");
           }}
         />
       )}

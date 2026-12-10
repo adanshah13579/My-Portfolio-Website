@@ -8,7 +8,7 @@ export default function Process() {
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <SectionHead
           id="process-title"
-          index="04"
+          index="02"
           label="How we work"
           title={
             <>

@@ -4,7 +4,7 @@ import Reveal from "./Reveal";
 import SectionHead from "./SectionHead";
 import TechLogo, { iconFor } from "./TechLogo";
 
-const glyphs = [
+export const glyphs = [
   // 01 Web & SaaS
   <path key="w" d="M3 5.5A1.5 1.5 0 0 1 4.5 4h15A1.5 1.5 0 0 1 21 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5v-13ZM3 9h18M9 13l-2 2 2 2M15 13l2 2-2 2M13 12l-2 6" />,
   // 02 Mobile
@@ -26,7 +26,7 @@ export default function Services() {
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <SectionHead
             id="services-title"
-            index="03"
+            index="01"
             label="Agency Services"
             title={
               <>
@@ -51,8 +51,9 @@ export default function Services() {
           {services.map((s, i) => (
             <Reveal
               key={s.num}
+              id={`service-${s.num}`}
               delay={0.04 * i}
-              className="card card-glow group relative flex h-full flex-col overflow-hidden p-6 sm:p-7"
+              className="card card-glow group relative flex h-full scroll-mt-24 flex-col overflow-hidden p-6 sm:p-7"
             >
               {/* Subtle top gold hover sheen */}
               <div

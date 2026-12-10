@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useState } from "react";
 import { profile } from "@/lib/profile";
@@ -8,10 +9,9 @@ import { IS_DEV } from "@/lib/studio-client";
 import { Close, Menu, WhatsApp } from "./Icons";
 
 const links = [
-  { href: "/#work", label: "Projects" },
-  { href: "/#services", label: "Services" },
-  { href: "/#process", label: "Process" },
-  { href: "/#skills", label: "Tech Stack" },
+  { href: "/work/", label: "Work" },
+  { href: "/services/", label: "Services" },
+  { href: "/services/#process", label: "Process" },
   { href: "/#reviews", label: "Reviews" },
   { href: "/#contact", label: "Contact" },
 ];
@@ -19,6 +19,8 @@ const links = [
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const path = usePathname() ?? "/";
+  const active = (href: string) => !href.includes("#") && path.startsWith(href.replace(/\/$/, ""));
 
   useEffect(() => {
     const on = () => setScrolled(window.scrollY > 12);
@@ -77,7 +79,8 @@ export default function Navbar() {
               <li key={l.href}>
                 <Link
                   href={l.href}
-                  className="rounded-full px-3.5 py-2 text-sm text-muted transition-colors hover:text-accent"
+                  aria-current={active(l.href) ? "page" : undefined}
+                  className={`rounded-full px-3.5 py-2 text-sm transition-colors hover:text-accent ${active(l.href) ? "bg-surface-2 text-ink" : "text-muted"}`}
                 >
                   {l.label}
                 </Link>

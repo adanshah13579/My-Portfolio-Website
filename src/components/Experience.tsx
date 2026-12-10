@@ -10,7 +10,7 @@ export default function Experience() {
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <SectionHead
           id="skills-title"
-          index="05"
+          index="03"
           label="Tech Stack"
           title={
             <>
