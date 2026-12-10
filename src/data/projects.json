@@ -1,0 +1,678 @@
+[
+  {
+    "slug": "ghar-se",
+    "title": "Ghar Se",
+    "subtitle": "Food & services marketplace ecosystem",
+    "category": "marketplace",
+    "kind": "Flagship Product",
+    "status": "Live on Google Play",
+    "link": "https://play.google.com/store/apps/details?id=com.gharse.marketplace",
+    "linkLabel": "Google Play",
+    "stack": [
+      "React Native Expo 54",
+      "Fastify",
+      "Node.js",
+      "PostgreSQL",
+      "Supabase",
+      "WebSockets (ws)",
+      "Zod",
+      "React Vite Admin"
+    ],
+    "summary": "Hyperlocal food and home-business marketplace built end-to-end with an Expo 54 mobile app, Fastify backend, live WebSockets, and an operations admin portal.",
+    "features": [
+      "Fastify backend structured with Repository Pattern, Zod runtime schema validation, and Swagger API docs",
+      "Low-latency native WebSocket layer (ws) for live order tracking, buyer–seller chat, and instant notifications",
+      "Production Android release on Google Play (v1.0.5) using Expo Router, TanStack Query, and proximity location search",
+      "React + Vite administrative dashboard for seller KYC onboarding, dispute mediation, and revenue analytics"
+    ],
+    "overview": [
+      "Hyperlocal peer-to-peer marketplace engineered end-to-end by Shah Software Agency, enabling home-based culinary and craft entrepreneurs to run digital storefronts and sell directly to neighborhood customers.",
+      "Spans a cross-platform Expo SDK 54 mobile app, a repository-structured Fastify + PostgreSQL API, real-time WebSocket communication, and a full web operations portal."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "tovopro",
+    "title": "Tovopro",
+    "subtitle": "Field services & dispatch marketplace",
+    "category": "mobile",
+    "kind": "Enterprise Client Platform",
+    "status": "Live on App Store",
+    "link": "https://apps.apple.com/us/app/tovopro/id6757845220",
+    "linkLabel": "App Store",
+    "stack": [
+      "React Native Expo",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Stripe Payments",
+      "Socket.io",
+      "Google Maps & Places",
+      "Zod"
+    ],
+    "summary": "Field service ecosystem spanning an iOS/Android consumer & technician app, company operations web portal, Stripe subscriptions, and live GPS dispatch.",
+    "features": [
+      "Integrated @stripe/stripe-react-native for provider subscriptions and multi-party escrow payments",
+      "Live technician GPS tracking with react-native-maps, Google Places autocomplete, and ETA heartbeats over Socket.io",
+      "Real-time buyer–provider chat with OTP verification, Apple Sign-In, and Google OAuth",
+      "Company operations web portal for lead management, scheduling, and automated cron billing"
+    ],
+    "overview": [
+      "Comprehensive on-demand field services platform live on the Apple App Store where customers book cleaning, repair, beauty, and renovation professionals while service companies manage leads, chats, and dispatches."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "sara-textile-erp",
+    "title": "Sara Textile ERP",
+    "subtitle": "Industrial manufacturing & plant operations ERP",
+    "category": "admin",
+    "kind": "Enterprise ERP",
+    "status": "Live Plant System",
+    "link": "",
+    "linkLabel": "",
+    "stack": [
+      "Next.js App Router",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma ORM",
+      "Jose JWT Auth",
+      "Granular RBAC",
+      "shadcn/ui",
+      "Tailwind CSS",
+      "Zod"
+    ],
+    "summary": "Mission-critical manufacturing ERP running daily on a textile plant floor — managing loom quality metrics, warp beams, yarn inventory, RBAC security, and workforce payroll.",
+    "features": [
+      "Multi-tier RBAC permission matrix (Role, Module, Resource, Permission) with immutable PermissionAuditLog and LoginThrottle",
+      "Relational floor modeling for weaving looms (FloorLoom), warp beams (FloorBeam), and yarn movements (FloorYarnMovement)",
+      "Same-day dual shift quality runs with backdated supervisor edits without interrupting active loom shifts",
+      "Automated monthly payroll calculation engine processing attendance, advance loans, and floor deductions"
+    ],
+    "overview": [
+      "Engineered from the ground up after a full month of daily on-site requirement gathering on the weaving factory floor, delivering zero-friction operational control across manufacturing, quality assurance, and payroll."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "marketshaft",
+    "title": "MarketShaft",
+    "subtitle": "Commercial multi-vendor mobile marketplace",
+    "category": "marketplace",
+    "kind": "Enterprise Client Platform",
+    "status": "Live on Google Play",
+    "link": "https://play.google.com/store/apps/details?id=com.marketshaft.app&hl=en",
+    "linkLabel": "Google Play",
+    "stack": [
+      "React Native Expo",
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "Prisma ORM",
+      "Socket.io",
+      "Apple & Google OAuth",
+      "i18next",
+      "React Admin"
+    ],
+    "summary": "International classifieds and multi-vendor marketplace with cross-platform mobile apps, 4-role access control, live price negotiation chat, and an admin moderation suite.",
+    "features": [
+      "Role-based access across admin, worker, service provider, and buyer accounts",
+      "Native Apple & Google OAuth authentication and multilingual i18next real-time language switching",
+      "Socket.io live negotiation chat with image attachments, unread counts, and delivery receipts",
+      "Prisma + PostgreSQL backend with node-cron automated advert archiving and bulk admin moderation"
+    ],
+    "overview": [
+      "Location-aware multi-vendor commercial marketplace live on Google Play, connecting service providers, local merchants, and buyers across mobile and web admin interfaces."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "savanna-lodge",
+    "title": "Savanna Lodge",
+    "subtitle": "Luxury hospitality booking & headless CMS",
+    "category": "web",
+    "kind": "Client Platform",
+    "status": "Live Website",
+    "link": "https://savannalodge.com/",
+    "linkLabel": "savannalodge.com",
+    "stack": [
+      "Next.js SSR",
+      "Strapi Headless CMS",
+      "PostgreSQL",
+      "AWS S3",
+      "Mux Video",
+      "Framer Motion",
+      "Zod"
+    ],
+    "summary": "Server-rendered luxury safari lodge booking platform powered by Mux adaptive video streaming, Strapi Headless CMS on PostgreSQL, and AWS S3 media pipelines.",
+    "features": [
+      "Next.js SSR architecture with @mux/mux-player-react streaming and smooth motion transitions",
+      "Headless Strapi CMS on PostgreSQL with automated AWS S3 asset storage and multi-language editorial workflows",
+      "Validated reservation inquiry engine with automated email confirmations via Nodemailer"
+    ],
+    "overview": [
+      "Luxury hospitality booking and editorial content platform built for an international safari lodge client, pairing fast server-side rendering with effortless headless content management."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "deals-off-market",
+    "title": "Deals Off Market",
+    "subtitle": "Commercial real estate & PDF valuation engine",
+    "category": "marketplace",
+    "kind": "Client Platform",
+    "status": "Live Website",
+    "link": "https://dealsoffmarket.com/",
+    "linkLabel": "dealsoffmarket.com",
+    "stack": [
+      "Next.js / React",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Redis Caching",
+      "@react-pdf/renderer",
+      "SendGrid",
+      "Socket.io"
+    ],
+    "summary": "Off-market commercial real estate investment platform with Redis-cached property search, automated SendGrid investor alerts, and instant PDF investment brochures.",
+    "features": [
+      "Dynamic client-side PDF generation (@react-pdf/renderer & HTML2Canvas) for instant branded investment memoranda",
+      "Redis caching layer in Express for high-speed property search and ROI filtering",
+      "Automated SendGrid deal alerts matched to investor zip codes and acquisition criteria"
+    ],
+    "overview": [
+      "Live off-market real estate marketplace enabling institutional investors, brokers, and property sellers to evaluate unlisted assets, receive territory alerts, and export valuation brochures."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "housemade",
+    "title": "HouseMade",
+    "subtitle": "Real estate & on-demand home services platform",
+    "category": "mobile",
+    "kind": "Enterprise Client Ecosystem",
+    "status": "Live Website",
+    "link": "https://housemade.netlify.app/",
+    "linkLabel": "housemade.netlify.app",
+    "stack": [
+      "React Native Expo",
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "Prisma ORM",
+      "Google Places",
+      "Socket.io",
+      "Zod"
+    ],
+    "summary": "End-to-end home management ecosystem connecting homeowners, service technicians, and real estate agents across mobile apps and an agent operations web portal.",
+    "features": [
+      "Expo cross-platform mobile app with Google Places autocomplete, document uploads, and live Socket.io job updates",
+      "PostgreSQL + Prisma relational backend modeling property units, maintenance work-orders, and agent schedules",
+      "Dedicated web operations portal for real estate agents to oversee maintenance requests and service completions"
+    ],
+    "overview": [
+      "Multi-role home management and property maintenance platform unifying homeowners, real estate representatives, and on-demand service providers."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "netizens-choice",
+    "title": "NetizensChoice",
+    "subtitle": "Community & verified sentiment voting platform",
+    "category": "mobile",
+    "kind": "Client Platform",
+    "status": "Active Production",
+    "link": "",
+    "linkLabel": "",
+    "stack": [
+      "React Native Expo",
+      "React Vite",
+      "Node.js",
+      "Express.js",
+      "Prisma ORM",
+      "PostgreSQL",
+      "Zod"
+    ],
+    "summary": "Public sentiment and verified community polling platform featuring a consumer mobile app, concurrent vote tallying API, and an operations dashboard.",
+    "features": [
+      "Cross-platform Expo mobile app with localized multi-language support and category feed discovery",
+      "Concurrent poll & sentiment engine with duplicate-vote prevention, slider polls, and live tallying",
+      "React + Vite operations console for poll moderation, topic curation, and sentiment analytics"
+    ],
+    "overview": [
+      "Engineered the mobile client, Express + Prisma voting API, and web operations admin panel for a high-concurrency public polling and consumer sentiment platform."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "movmi",
+    "title": "Movmi",
+    "subtitle": "PERN digital creator marketplace",
+    "category": "marketplace",
+    "kind": "Movmi LLC · USA",
+    "status": "Commercial Release",
+    "link": "https://lnkd.in/dKS-7Czr",
+    "linkLabel": "View Project",
+    "stack": [
+      "PostgreSQL",
+      "Express.js",
+      "React",
+      "Node.js",
+      "Redux Toolkit",
+      "Tailwind CSS",
+      "shadcn/ui"
+    ],
+    "summary": "Digital products marketplace where creators and design studios sell downloadable assets with faceted sub-category search, Redux cart lifecycle, and secure download tokens.",
+    "features": [
+      "High-speed catalog filtering across sub-categories, price tiers, free-tier toggles, and popularity rankings",
+      "Redux Toolkit cart lifecycle, creator royalty calculations, and token-authorized asset downloads",
+      "Creator analytics tracking product visits, ratings, reviews, and download volume"
+    ],
+    "overview": [
+      "Full-stack PERN marketplace built for Movmi LLC (Texas, USA), giving digital creators a fast storefront for licensing and delivering downloadable assets."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "drivebids",
+    "title": "DriveBids & AutoBidss",
+    "subtitle": "Real-time car auction web, mobile & admin suite",
+    "category": "marketplace",
+    "kind": "Full-Stack Ecosystem",
+    "status": "Live Platform",
+    "link": "https://car-bidding-platform.netlify.app/",
+    "linkLabel": "car-bidding-platform.netlify.app",
+    "stack": [
+      "React",
+      "React Native Expo",
+      "Material UI",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "WebSockets"
+    ],
+    "summary": "Complete automotive auction ecosystem spanning the live web bidding platform, iOS/Android mobile bidding app with outbid push alerts, and the inspection admin console.",
+    "features": [
+      "Real-time WebSocket bidding engine with synchronized countdown clocks, bid increments, and reserve validations",
+      "Expo React Native mobile app with instant push alerts for outbids and closing auctions",
+      "Operations admin suite for vehicle verification, document inspections, bid audit trails, and settlements"
+    ],
+    "video": "https://res.cloudinary.com/dn1x8zwti/video/upload/v1775269805/Screenrecording_20250918_184704_xmpsjv.mp4",
+    "overview": [
+      "End-to-end live automotive auction platform uniting vehicle sellers, real-time web and mobile bidders, and back-office auction administrators."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "thinkerth",
+    "title": "Thinkerth",
+    "subtitle": "AI-driven educational assessment SaaS",
+    "category": "web",
+    "kind": "Commercial SaaS",
+    "status": "Production Platform",
+    "link": "",
+    "linkLabel": "",
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "@react-pdf/renderer",
+      "Recharts",
+      "Zustand",
+      "Socket.io",
+      "Zod"
+    ],
+    "summary": "Cognitive and educational testing SaaS delivering multi-step adaptive assessments, Recharts learning analytics, and instant downloadable PDF score reports.",
+    "features": [
+      "Client-side dynamic PDF report generation (@react-pdf/renderer) immediately upon test completion",
+      "Interactive learning progression and cohort telemetry charts built with Recharts",
+      "Multi-step assessment engine powered by Zustand state management and strict Zod validation"
+    ],
+    "overview": [
+      "Interactive educational assessment platform providing automated student evaluation, real-time progression tracking, and instant PDF diagnostic reports."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "cramquest",
+    "title": "CramQuest",
+    "subtitle": "60fps gamified mobile EdTech app",
+    "category": "mobile",
+    "kind": "Client Mobile App",
+    "status": "Mobile Platform",
+    "link": "",
+    "linkLabel": "",
+    "stack": [
+      "React Native Expo",
+      "@shopify/flash-list",
+      "Reanimated",
+      "Firebase",
+      "Google Maps & Places"
+    ],
+    "summary": "High-performance mobile micro-learning app featuring gesture-animated flashcard decks, gamified quizzes, study groups, and campus location discovery.",
+    "features": [
+      "60fps list rendering across thousands of quiz cards using @shopify/flash-list",
+      "Smooth gesture-driven flashcard flip physics engineered with React Native Reanimated worklets",
+      "Firebase real-time study groups and campus location features via Maps & Places"
+    ],
+    "overview": [
+      "Mobile study and exam-prep platform tuned for native 60fps responsiveness, interactive flashcard gestures, and collaborative student groups."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "ptflash",
+    "title": "ptflash",
+    "subtitle": "Medical & physical therapy learning suite",
+    "category": "mobile",
+    "kind": "Enterprise Mobile & Web",
+    "status": "Production System",
+    "link": "",
+    "linkLabel": "",
+    "stack": [
+      "Angular",
+      "Ionic / Capacitor",
+      "TypeScript",
+      "NGXS Store",
+      "Pusher / WebSockets",
+      "Chart.js"
+    ],
+    "summary": "Cross-platform medical exam preparation suite for physical therapists featuring offline-synced flashcards, real-time deck sync, and retention analytics.",
+    "features": [
+      "Hybrid mobile & web client using Capacitor storage plugins for offline study sessions with automatic cloud resync",
+      "NGXS state store paired with Pusher WebSockets for real-time collaborative study decks",
+      "Student retention curves and milestone telemetry visualized with Chart.js"
+    ],
+    "overview": [
+      "Specialized physical therapy examination platform delivering offline-capable study decks and detailed student performance analytics across mobile and web."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "camper-dollar",
+    "title": "Camper Dollar",
+    "subtitle": "RV fleet rental, digital handover & admin platform",
+    "category": "marketplace",
+    "kind": "Client Platform",
+    "status": "Deployed System",
+    "link": "",
+    "linkLabel": "",
+    "stack": [
+      "React",
+      "Material UI",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "date-fns"
+    ],
+    "summary": "Recreational vehicle rental marketplace and admin console featuring digital handover condition protocols, flexible booking calendars, and a traveler community feed.",
+    "features": [
+      "Digital vehicle handover workflow with condition checklists, photo verification, and timestamped sign-offs",
+      "Flexible date reservation engine (date-fns) with damage-deposit tracking",
+      "Traveler social feed, direct messaging, and dedicated fleet moderation admin dashboard"
+    ],
+    "overview": [
+      "Full-stack camper van rental ecosystem combining vehicle commerce, structured handover compliance, social community features, and administrative fleet oversight."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "ems",
+    "title": "EMS Arabic",
+    "subtitle": "Location-aware emergency & maintenance app",
+    "category": "mobile",
+    "kind": "Client Mobile App",
+    "status": "Deployed System",
+    "link": "",
+    "linkLabel": "",
+    "stack": [
+      "React Native",
+      "Google Maps API",
+      "Node.js",
+      "WebSockets",
+      "Push Notifications"
+    ],
+    "summary": "On-demand emergency and local maintenance booking app with live GPS technician discovery, distance/ETA routing, and milestone push alerts.",
+    "features": [
+      "Live Google Maps & device GPS plotting of nearby certified technicians with real-time travel ETAs",
+      "Interactive appointment scheduling, milestone push notifications, and verified provider ratings"
+    ],
+    "overview": [
+      "Geo-aware cross-platform mobile booking system connecting customers with nearby emergency and maintenance technicians in real time."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "color-full",
+    "title": "Color-Full",
+    "subtitle": "Interactive palette, contrast & token export tool",
+    "category": "web",
+    "kind": "SaaS Design Tool",
+    "status": "Deployed Web App",
+    "link": "",
+    "linkLabel": "",
+    "stack": [
+      "Next.js",
+      "Sanity Headless CMS",
+      "HTML5 Canvas",
+      "Framer Motion"
+    ],
+    "summary": "Design tooling web app for interactive color palette generation, WCAG contrast checking, HTML5 Canvas PNG/CSS token export, and Sanity CMS articles.",
+    "features": [
+      "HTML5 Canvas graphics engine exporting high-resolution palette PNGs and ready-to-use CSS design tokens",
+      "Accessibility contrast analyzer and Sanity Headless CMS editorial trend showcases"
+    ],
+    "overview": [
+      "Fast Next.js design utility and editorial showcase built for designers and frontend teams to craft, test, and export accessible color systems."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "video-music-suite",
+    "title": "Streaming & Music Admin Suite",
+    "subtitle": "Live creator streaming UI & audio analytics CMS",
+    "category": "admin",
+    "kind": "Partner Delivery",
+    "status": "Production Suite",
+    "link": "",
+    "linkLabel": "",
+    "stack": [
+      "React",
+      "Material UI",
+      "Recharts",
+      "Node.js",
+      "Express.js",
+      "MongoDB"
+    ],
+    "summary": "Media streaming frontend and administrative telemetry portal featuring Recharts listener analytics, batch catalog upload tools, and playlist curation.",
+    "features": [
+      "Responsive streaming metric charts (Recharts) tracking playback volume, active cohorts, and licensing data",
+      "Batch audio/video catalog upload workflows, metadata editors, and live broadcast room layouts"
+    ],
+    "video": "https://res.cloudinary.com/dn1x8zwti/video/upload/v1775269899/WhatsApp_Video_2026-04-04_at_7.06.40_AM_dqvx8a.mp4",
+    "overview": [
+      "Production media suite combining an interactive live-streaming web experience with a data-rich back-office CMS for catalog and listener analytics."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "memoire",
+    "title": "Memoire",
+    "subtitle": "Encrypted mobile multimedia journaling app",
+    "category": "mobile",
+    "kind": "Mobile Product",
+    "status": "Native Mobile App",
+    "link": "",
+    "linkLabel": "",
+    "stack": [
+      "React Native Expo",
+      "NativeWind",
+      "Zustand",
+      "Camera & Geotagging",
+      "Reanimated"
+    ],
+    "summary": "Cross-platform multimedia journaling app with local encryption, camera integration, gesture card animations, and an interactive geotagged map timeline.",
+    "features": [
+      "Encrypted local multimedia storage paired with Zustand state and smooth Reanimated card transitions",
+      "Interactive map timeline pinning daily photo/audio memories by GPS coordinates"
+    ],
+    "overview": [
+      "Privacy-first native mobile journaling experience built with Expo, NativeWind, and map geotagging."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "soft-market",
+    "title": "Soft Market",
+    "subtitle": "Real estate marketplace & seller analytics portal",
+    "category": "marketplace",
+    "kind": "Client Platform",
+    "status": "Client Build (NDA)",
+    "link": "",
+    "linkLabel": "",
+    "stack": [
+      "React",
+      "Material UI",
+      "Node.js",
+      "Express.js",
+      "MongoDB"
+    ],
+    "summary": "Property listing marketplace paired with an analytics-driven seller dashboard and built-in real-time buyer–seller inquiry messaging.",
+    "features": [
+      "Multi-filter property search across location, specifications, and price ranges",
+      "Dedicated seller console with listing performance telemetry and integrated chat"
+    ],
+    "overview": [
+      "Commercial real estate discovery marketplace and seller operations dashboard delivered for a private property client."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "zuzi",
+    "title": "Zuzi",
+    "subtitle": "RTL e-commerce resale marketplace",
+    "category": "marketplace",
+    "kind": "Client Platform",
+    "status": "Production Store",
+    "link": "",
+    "linkLabel": "",
+    "stack": [
+      "React",
+      "Material UI",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Payments"
+    ],
+    "summary": "Second-hand e-commerce marketplace engineered with complete Hebrew right-to-left (RTL) localization, integrated checkout, and buyer–seller messaging.",
+    "features": [
+      "Full RTL layout architecture with category filtering and mobile-first checkout",
+      "Integrated payment processing, verified seller ratings, and direct messaging"
+    ],
+    "video": "https://res.cloudinary.com/dn1x8zwti/video/upload/v1775269696/Screenrecording_20250502_203857_dw6eyi.mp4",
+    "overview": [
+      "International resale e-commerce platform built with full RTL localization, secure payments, and peer-to-peer messaging."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "joinhpm",
+    "title": "JoinHPM",
+    "subtitle": "Web platform & client onboarding portal",
+    "category": "web",
+    "kind": "Client Delivery",
+    "status": "Live Website",
+    "link": "https://joinhpm.netlify.app/",
+    "linkLabel": "joinhpm.netlify.app",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Responsive UI"
+    ],
+    "summary": "Modern web platform and service portal built for fast onboarding, clear service presentation, and responsive performance across devices.",
+    "features": [
+      "Clean, conversion-focused landing and onboarding experience",
+      "Responsive layout tuned for fast load times across desktop and mobile",
+      "Modular React component architecture ready for rapid iteration"
+    ],
+    "overview": [
+      "Designed and shipped the JoinHPM web platform with a clean interface, fast static delivery, and responsive UX."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "luxevia",
+    "title": "Luxevia",
+    "subtitle": "Modern luxury brand & e-commerce storefront",
+    "category": "web",
+    "kind": "Client Delivery",
+    "status": "Live Website",
+    "link": "https://luxevia-372.netlify.app/",
+    "linkLabel": "luxevia-372.netlify.app",
+    "stack": [
+      "React",
+      "Tailwind CSS",
+      "E-Commerce UI",
+      "Responsive Design"
+    ],
+    "summary": "Editorial-grade storefront and brand showcase crafted for luxury product presentation, smooth browsing, and high-conversion mobile shopping.",
+    "features": [
+      "Polished brand showcase with responsive product collections",
+      "Fast page transitions and mobile-first browsing layout",
+      "Optimized asset delivery for instant storefront loading"
+    ],
+    "overview": [
+      "Built a refined, fast-loading digital storefront for Luxevia focused on visual clarity and seamless product discovery."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "coffee-shop-bakery",
+    "title": "Coffee Shop & Bakery",
+    "subtitle": "Cafe menu, ordering & brand website",
+    "category": "web",
+    "kind": "Client Delivery",
+    "status": "Live Website",
+    "link": "https://coffee-shop-bakery.netlify.app/",
+    "linkLabel": "coffee-shop-bakery.netlify.app",
+    "stack": [
+      "React",
+      "Tailwind CSS",
+      "Menu & Ordering UI",
+      "Responsive Web"
+    ],
+    "summary": "Warm, responsive cafe and artisan bakery website featuring interactive menu browsing, featured items, and mobile-friendly customer inquiries.",
+    "features": [
+      "Categorized cafe & bakery menu display with crisp mobile layout",
+      "Fast-loading storefront tailored for local hospitality businesses",
+      "Direct customer inquiry and order flow across desktop and mobile"
+    ],
+    "overview": [
+      "Delivered a modern hospitality website for a coffee shop and bakery with an inviting menu experience and fast static hosting."
+    ],
+    "cover": null,
+    "gallery": []
+  }
+]
