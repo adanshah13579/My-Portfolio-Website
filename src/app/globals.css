@@ -114,6 +114,33 @@ body {
   border-radius: 24px;
 }
 
+.card-glow {
+  transition: border-color 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+@media (hover: hover) {
+  .card-glow:hover {
+    border-color: var(--line-strong);
+    transform: translateY(-3px);
+    box-shadow: 0 24px 60px -30px rgb(197 248 42 / 0.22), inset 0 1px 0 rgb(255 255 255 / 0.06);
+  }
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+.marquee {
+  animation: marquee var(--dur, 40s) linear infinite;
+}
+.marquee-rev {
+  animation: marquee var(--dur, 40s) linear infinite reverse;
+}
+.pause-hover:hover .marquee,
+.pause-hover:hover .marquee-rev {
+  animation-play-state: paused;
+}
+
 /* faint grid behind the hero */
 .grid-bg {
   background-image:

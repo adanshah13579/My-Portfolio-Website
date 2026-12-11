@@ -1,6 +1,7 @@
 import { experience, skills } from "@/lib/profile";
 import Reveal from "./Reveal";
 import SectionHead from "./SectionHead";
+import TechLogo, { iconFor, techColor } from "./TechLogo";
 
 export default function Experience() {
   return (
@@ -10,7 +11,7 @@ export default function Experience() {
           <div className="lg:sticky lg:top-28 lg:self-start">
             <SectionHead
               id="exp-title"
-              index="04"
+              index="03"
               label="Experience"
               title={
                 <>
@@ -49,7 +50,7 @@ export default function Experience() {
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <SectionHead
             id="skills-title"
-            index="05"
+            index="04"
             label="Toolkit"
             title={
               <>
@@ -57,16 +58,35 @@ export default function Experience() {
               </>
             }
           />
-          <div className="mt-14 grid gap-5 sm:grid-cols-2">
+          <div className="mt-14 grid gap-5 lg:grid-cols-2">
             {skills.map((g, i) => (
-              <Reveal key={g.group} delay={0.04 * i} className="card p-7">
+              <Reveal key={g.group} delay={0.04 * i} className="card p-6 sm:p-7">
                 <h3 className="label">{g.group}</h3>
-                <ul className="mt-5 flex flex-wrap gap-2">
-                  {g.items.map((s) => (
-                    <li key={s} className="rounded-full border border-line bg-bg/50 px-3.5 py-1.5 text-[0.92rem]">
-                      {s}
-                    </li>
-                  ))}
+                <ul className="mt-5 grid grid-cols-2 gap-2.5 sm:grid-cols-3">
+                  {g.items.map((s) => {
+                    const k = iconFor(s);
+                    const color = k ? techColor(k) : "#c5f82a";
+                    return (
+                      <li
+                        key={s}
+                        className="group flex items-center gap-2.5 rounded-2xl border border-line bg-bg/60 px-3 py-2.5 text-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-line-strong hover:bg-surface-2"
+                        style={{ ["--glow" as string]: color }}
+                      >
+                        {k ? (
+                          <span className="grid h-7 w-7 shrink-0 place-items-center rounded-lg bg-white/[0.04]">
+                            <TechLogo k={k} size={17} />
+                          </span>
+                        ) : (
+                          <span aria-hidden className="grid h-7 w-7 shrink-0 place-items-center rounded-lg bg-accent/10 font-mono text-[0.65rem] font-bold text-accent">
+                            {s.slice(0, 2).toUpperCase()}
+                          </span>
+                        )}
+                        <span className="truncate font-medium text-ink/90 group-hover:text-ink">
+                          {s}
+                        </span>
+                      </li>
+                    );
+                  })}
                 </ul>
               </Reveal>
             ))}
@@ -76,4 +96,3 @@ export default function Experience() {
     </>
   );
 }
-

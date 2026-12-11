@@ -1,6 +1,7 @@
 import type { Img, Project } from "./types";
 
-export const IS_DEV = process.env.NODE_ENV === "development";
+// Hidden for live deployment. Set to `process.env.NODE_ENV === "development"` to upload locally.
+export const IS_DEV = false;
 export const STUDIO_API = "http://127.0.0.1:3099";
 
 export type CloudinaryStatus = {

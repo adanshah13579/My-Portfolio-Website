@@ -10,6 +10,7 @@ import type { Project } from "@/lib/types";
 import { ArrowRight, ArrowUpRight, Edit, LinkIcon, Lock, Plus, Upload } from "./Icons";
 import ProjectEditorModal from "./ProjectEditorModal";
 import SectionHead from "./SectionHead";
+import TechLogo, { iconFor } from "./TechLogo";
 
 type Filter = (typeof categories)[number]["id"];
 
@@ -45,7 +46,7 @@ export default function Work() {
           <div className="flex flex-wrap items-end justify-between gap-6">
             <SectionHead
               id="work-title"
-              index="02"
+              index="06"
               label="Selected work"
               title={
                 <>
@@ -203,9 +204,15 @@ function Card({ p, i, onEdit }: { p: Project; i: number; onEdit: () => void }) {
           </h3>
           <p className="mt-2.5 line-clamp-2 text-[0.94rem] leading-relaxed text-muted">{p.summary}</p>
           <ul className="mt-4 flex flex-wrap gap-1.5" aria-label="Tech stack">
-            {p.stack.slice(0, 3).map((s) => (
-              <li key={s} className="chip">{s}</li>
-            ))}
+            {p.stack.slice(0, 3).map((s) => {
+              const k = iconFor(s);
+              return (
+                <li key={s} className="chip gap-1.5">
+                  {k && <TechLogo k={k} size={12} />}
+                  {s}
+                </li>
+              );
+            })}
             {p.stack.length > 3 && <li className="chip">+{p.stack.length - 3}</li>}
           </ul>
 

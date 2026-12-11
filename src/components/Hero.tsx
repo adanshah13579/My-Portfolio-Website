@@ -1,6 +1,7 @@
 import { profile } from "@/lib/profile";
 import { ArrowRight, Pin, WhatsApp } from "./Icons";
 import Reveal from "./Reveal";
+import TypingRole from "./TypingRole";
 
 export default function Hero() {
   return (
@@ -11,9 +12,14 @@ export default function Hero() {
       <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-[1.25fr_0.75fr]">
         <div>
           <Reveal>
-            <p className="inline-flex items-center gap-2.5 rounded-full border border-line bg-surface/60 py-1.5 pr-4 pl-3 text-sm text-muted">
-              <span className="live-dot" aria-hidden /> Available for full-time & freelance
-            </p>
+            <div className="flex flex-wrap items-center gap-3">
+              <p className="inline-flex items-center gap-2.5 rounded-full border border-line bg-surface/60 py-1.5 pr-4 pl-3 text-sm text-muted">
+                <span className="live-dot" aria-hidden /> Available for full-time & freelance
+              </p>
+              <span className="inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-3.5 py-1.5">
+                <TypingRole />
+              </span>
+            </div>
           </Reveal>
           <Reveal delay={0.05}>
             <h1 className="mt-7 text-[clamp(2.6rem,7vw,5.4rem)] leading-[0.98] font-semibold tracking-[-0.035em]">

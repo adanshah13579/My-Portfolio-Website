@@ -16,7 +16,7 @@ export default function Contact() {
         <Reveal className="card relative overflow-hidden p-8 sm:p-14">
           <div aria-hidden className="pointer-events-none absolute -top-32 -right-32 h-96 w-96 rounded-full bg-accent/10 blur-[100px]" />
           <p className="label">
-            <span className="text-accent">06</span> / Contact
+            <span className="text-accent">07</span> / Contact
           </p>
           <h2 id="contact-title" className="mt-4 max-w-3xl text-[clamp(2.2rem,5.5vw,4.4rem)] leading-[1] font-semibold tracking-[-0.035em]">
             Have a product in mind? <span className="serif text-accent italic">Let&apos;s talk.</span>

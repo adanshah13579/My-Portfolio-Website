@@ -7,10 +7,11 @@ import { profile } from "@/lib/profile";
 import { Close, Menu, WhatsApp } from "./Icons";
 
 const links = [
-  { href: "/#work", label: "Work" },
   { href: "/#live", label: "Live apps" },
+  { href: "/#reviews", label: "Reviews" },
   { href: "/#experience", label: "Experience" },
   { href: "/#skills", label: "Skills" },
+  { href: "/#work", label: "Work" },
   { href: "/#contact", label: "Contact" },
 ];
 

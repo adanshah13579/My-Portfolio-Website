@@ -2,6 +2,7 @@ import { systems, wa } from "@/lib/profile";
 import { Lock, WhatsApp } from "./Icons";
 import Reveal from "./Reveal";
 import SectionHead from "./SectionHead";
+import TechLogo, { iconFor } from "./TechLogo";
 
 export default function Systems() {
   return (
@@ -9,7 +10,7 @@ export default function Systems() {
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <SectionHead
           id="systems-title"
-          index="03"
+          index="05"
           label="Under the hood"
           title={
             <>
@@ -30,9 +31,15 @@ export default function Systems() {
                   <h3 className="mt-4 text-3xl font-semibold tracking-tight">{s.name}</h3>
                   <p className="mt-4 leading-relaxed text-muted">{s.body}</p>
                   <ul className="mt-6 flex flex-wrap gap-1.5" aria-label="Tech stack">
-                    {s.stack.map((t) => (
-                      <li key={t} className="chip">{t}</li>
-                    ))}
+                    {s.stack.map((t) => {
+                      const k = iconFor(t);
+                      return (
+                        <li key={t} className="chip gap-1.5">
+                          {k && <TechLogo k={k} size={13} />}
+                          {t}
+                        </li>
+                      );
+                    })}
                   </ul>
                 </div>
                 <ul className="space-y-3 self-center">

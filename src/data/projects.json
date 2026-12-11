@@ -29,8 +29,26 @@
       "Hyperlocal peer-to-peer marketplace engineered end-to-end by Shah Software Agency, enabling home-based culinary and craft entrepreneurs to run digital storefronts and sell directly to neighborhood customers.",
       "Spans a cross-platform Expo SDK 54 mobile app, a repository-structured Fastify + PostgreSQL API, real-time WebSocket communication, and a full web operations portal."
     ],
-    "cover": null,
-    "gallery": []
+    "cover": {
+      "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796968922/shah-software-agency/ghar-se-mxikwcl0.webp",
+      "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796968922/shah-software-agency/ghar-se-mxikwcl0.webp",
+      "w": 892,
+      "h": 468
+    },
+    "gallery": [
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796968922/shah-software-agency/ghar-se-mxikwcl0.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796968922/shah-software-agency/ghar-se-mxikwcl0.webp",
+        "w": 892,
+        "h": 468
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796968923/shah-software-agency/ghar-se-mxikwejo.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796968923/shah-software-agency/ghar-se-mxikwejo.webp",
+        "w": 1033,
+        "h": 457
+      }
+    ]
   },
   {
     "slug": "tovopro",
@@ -61,8 +79,26 @@
     "overview": [
       "Comprehensive on-demand field services platform live on the Apple App Store where customers book cleaning, repair, beauty, and renovation professionals while service companies manage leads, chats, and dispatches."
     ],
-    "cover": null,
-    "gallery": []
+    "cover": {
+      "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796968943/shah-software-agency/tovopro-mxikwtku.webp",
+      "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796968943/shah-software-agency/tovopro-mxikwtku.webp",
+      "w": 1400,
+      "h": 701
+    },
+    "gallery": [
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796968943/shah-software-agency/tovopro-mxikwtku.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796968943/shah-software-agency/tovopro-mxikwtku.webp",
+        "w": 1400,
+        "h": 701
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796968944/shah-software-agency/tovopro-mxikwux8.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796968944/shah-software-agency/tovopro-mxikwux8.webp",
+        "w": 1400,
+        "h": 730
+      }
+    ]
   },
   {
     "slug": "sara-textile-erp",
@@ -94,8 +130,20 @@
     "overview": [
       "Engineered from the ground up after a full month of daily on-site requirement gathering on the weaving factory floor, delivering zero-friction operational control across manufacturing, quality assurance, and payroll."
     ],
-    "cover": null,
-    "gallery": []
+    "cover": {
+      "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796972985/shah-software-agency/sara-textile-erp-mxinbgap.webp",
+      "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796972985/shah-software-agency/sara-textile-erp-mxinbgap.webp",
+      "w": 1400,
+      "h": 660
+    },
+    "gallery": [
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796972985/shah-software-agency/sara-textile-erp-mxinbgap.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796972985/shah-software-agency/sara-textile-erp-mxinbgap.webp",
+        "w": 1400,
+        "h": 660
+      }
+    ]
   },
   {
     "slug": "marketshaft",
@@ -127,8 +175,32 @@
     "overview": [
       "Location-aware multi-vendor commercial marketplace live on Google Play, connecting service providers, local merchants, and buyers across mobile and web admin interfaces."
     ],
-    "cover": null,
-    "gallery": []
+    "cover": {
+      "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796968492/shah-software-agency/marketshaft-mxikn5lx.webp",
+      "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796968492/shah-software-agency/marketshaft-mxikn5lx.webp",
+      "w": 331,
+      "h": 211
+    },
+    "gallery": [
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796968492/shah-software-agency/marketshaft-mxikn5lx.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796968492/shah-software-agency/marketshaft-mxikn5lx.webp",
+        "w": 331,
+        "h": 211
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796968493/shah-software-agency/marketshaft-mxikn6qw.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796968493/shah-software-agency/marketshaft-mxikn6qw.webp",
+        "w": 670,
+        "h": 456
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796968494/shah-software-agency/marketshaft-mxikn7hk.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796968494/shah-software-agency/marketshaft-mxikn7hk.webp",
+        "w": 652,
+        "h": 454
+      }
+    ]
   },
   {
     "slug": "savanna-lodge",
@@ -157,8 +229,32 @@
     "overview": [
       "Luxury hospitality booking and editorial content platform built for an international safari lodge client, pairing fast server-side rendering with effortless headless content management."
     ],
-    "cover": null,
-    "gallery": []
+    "cover": {
+      "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796968246/shah-software-agency/savanna-lodge-mxikhvgw.webp",
+      "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796968246/shah-software-agency/savanna-lodge-mxikhvgw.webp",
+      "w": 1141,
+      "h": 580
+    },
+    "gallery": [
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796968246/shah-software-agency/savanna-lodge-mxikhvgw.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796968246/shah-software-agency/savanna-lodge-mxikhvgw.webp",
+        "w": 1141,
+        "h": 580
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796968247/shah-software-agency/savanna-lodge-mxikhx56.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796968247/shah-software-agency/savanna-lodge-mxikhx56.webp",
+        "w": 1147,
+        "h": 691
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796968248/shah-software-agency/savanna-lodge-mxikhy6i.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796968248/shah-software-agency/savanna-lodge-mxikhy6i.webp",
+        "w": 1362,
+        "h": 541
+      }
+    ]
   },
   {
     "slug": "deals-off-market",
@@ -188,8 +284,32 @@
     "overview": [
       "Live off-market real estate marketplace enabling institutional investors, brokers, and property sellers to evaluate unlisted assets, receive territory alerts, and export valuation brochures."
     ],
-    "cover": null,
-    "gallery": []
+    "cover": {
+      "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796917211/shah-software-agency/deals-off-market-mxhq40wu.webp",
+      "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796917211/shah-software-agency/deals-off-market-mxhq40wu.webp",
+      "w": 1400,
+      "h": 600
+    },
+    "gallery": [
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796917211/shah-software-agency/deals-off-market-mxhq40wu.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796917211/shah-software-agency/deals-off-market-mxhq40wu.webp",
+        "w": 1400,
+        "h": 600
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796917213/shah-software-agency/deals-off-market-mxhq42tl.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796917213/shah-software-agency/deals-off-market-mxhq42tl.webp",
+        "w": 1400,
+        "h": 596
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796917214/shah-software-agency/deals-off-market-mxhq43ov.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796917214/shah-software-agency/deals-off-market-mxhq43ov.webp",
+        "w": 1400,
+        "h": 601
+      }
+    ]
   },
   {
     "slug": "housemade",
@@ -219,8 +339,32 @@
     "overview": [
       "Multi-role home management and property maintenance platform unifying homeowners, real estate representatives, and on-demand service providers."
     ],
-    "cover": null,
-    "gallery": []
+    "cover": {
+      "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796968646/shah-software-agency/housemade-mxikqfry.webp",
+      "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796968646/shah-software-agency/housemade-mxikqfry.webp",
+      "w": 273,
+      "h": 582
+    },
+    "gallery": [
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796968646/shah-software-agency/housemade-mxikqfry.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796968646/shah-software-agency/housemade-mxikqfry.webp",
+        "w": 273,
+        "h": 582
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796968646/shah-software-agency/housemade-mxikqh94.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796968646/shah-software-agency/housemade-mxikqh94.webp",
+        "w": 271,
+        "h": 580
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796968647/shah-software-agency/housemade-mxikqhtg.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796968647/shah-software-agency/housemade-mxikqhtg.webp",
+        "w": 466,
+        "h": 423
+      }
+    ]
   },
   {
     "slug": "netizens-choice",
@@ -249,8 +393,26 @@
     "overview": [
       "Engineered the mobile client, Express + Prisma voting API, and web operations admin panel for a high-concurrency public polling and consumer sentiment platform."
     ],
-    "cover": null,
-    "gallery": []
+    "cover": {
+      "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796968735/shah-software-agency/netizens-choice-mxikscj0.webp",
+      "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796968735/shah-software-agency/netizens-choice-mxikscj0.webp",
+      "w": 303,
+      "h": 675
+    },
+    "gallery": [
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796968735/shah-software-agency/netizens-choice-mxikscj0.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796968735/shah-software-agency/netizens-choice-mxikscj0.webp",
+        "w": 303,
+        "h": 675
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796968735/shah-software-agency/netizens-choice-mxiksdvc.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796968735/shah-software-agency/netizens-choice-mxiksdvc.webp",
+        "w": 432,
+        "h": 562
+      }
+    ]
   },
   {
     "slug": "movmi",
@@ -310,8 +472,26 @@
     "overview": [
       "End-to-end live automotive auction platform uniting vehicle sellers, real-time web and mobile bidders, and back-office auction administrators."
     ],
-    "cover": null,
-    "gallery": []
+    "cover": {
+      "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796916573/shah-software-agency/drivebids-mxhpqcoa.webp",
+      "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796916573/shah-software-agency/drivebids-mxhpqcoa.webp",
+      "w": 1400,
+      "h": 609
+    },
+    "gallery": [
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796916573/shah-software-agency/drivebids-mxhpqcoa.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796916573/shah-software-agency/drivebids-mxhpqcoa.webp",
+        "w": 1400,
+        "h": 609
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796916574/shah-software-agency/drivebids-mxhpqe8z.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796916574/shah-software-agency/drivebids-mxhpqe8z.webp",
+        "w": 1400,
+        "h": 601
+      }
+    ]
   },
   {
     "slug": "thinkerth",
@@ -368,8 +548,32 @@
     "overview": [
       "Mobile study and exam-prep platform tuned for native 60fps responsiveness, interactive flashcard gestures, and collaborative student groups."
     ],
-    "cover": null,
-    "gallery": []
+    "cover": {
+      "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796969129/shah-software-agency/cramquest-mxil0syn.webp",
+      "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796969129/shah-software-agency/cramquest-mxil0syn.webp",
+      "w": 462,
+      "h": 1007
+    },
+    "gallery": [
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796969129/shah-software-agency/cramquest-mxil0syn.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796969129/shah-software-agency/cramquest-mxil0syn.webp",
+        "w": 462,
+        "h": 1007
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796969130/shah-software-agency/cramquest-mxil0ugw.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796969130/shah-software-agency/cramquest-mxil0ugw.webp",
+        "w": 1101,
+        "h": 1009
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796969131/shah-software-agency/cramquest-mxil0v3m.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796969131/shah-software-agency/cramquest-mxil0v3m.webp",
+        "w": 969,
+        "h": 1012
+      }
+    ]
   },
   {
     "slug": "ptflash",
@@ -397,8 +601,26 @@
     "overview": [
       "Specialized physical therapy examination platform delivering offline-capable study decks and detailed student performance analytics across mobile and web."
     ],
-    "cover": null,
-    "gallery": []
+    "cover": {
+      "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796973951/shah-software-agency/ptflash-mxinw5q4.webp",
+      "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796973951/shah-software-agency/ptflash-mxinw5q4.webp",
+      "w": 424,
+      "h": 747
+    },
+    "gallery": [
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796973951/shah-software-agency/ptflash-mxinw5q4.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796973951/shah-software-agency/ptflash-mxinw5q4.webp",
+        "w": 424,
+        "h": 747
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796973953/shah-software-agency/ptflash-mxinw7k6.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796973953/shah-software-agency/ptflash-mxinw7k6.webp",
+        "w": 369,
+        "h": 759
+      }
+    ]
   },
   {
     "slug": "camper-dollar",
@@ -426,8 +648,26 @@
     "overview": [
       "Full-stack camper van rental ecosystem combining vehicle commerce, structured handover compliance, social community features, and administrative fleet oversight."
     ],
-    "cover": null,
-    "gallery": []
+    "cover": {
+      "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796916623/shah-software-agency/camper-dollar-mxhprf14.webp",
+      "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796916623/shah-software-agency/camper-dollar-mxhprf14.webp",
+      "w": 1400,
+      "h": 640
+    },
+    "gallery": [
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796916623/shah-software-agency/camper-dollar-mxhprf14.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796916623/shah-software-agency/camper-dollar-mxhprf14.webp",
+        "w": 1400,
+        "h": 640
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796916624/shah-software-agency/camper-dollar-mxhprgi5.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796916624/shah-software-agency/camper-dollar-mxhprgi5.webp",
+        "w": 1400,
+        "h": 644
+      }
+    ]
   },
   {
     "slug": "ems",
@@ -453,8 +693,32 @@
     "overview": [
       "Geo-aware cross-platform mobile booking system connecting customers with nearby emergency and maintenance technicians in real time."
     ],
-    "cover": null,
-    "gallery": []
+    "cover": {
+      "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796973053/shah-software-agency/ems-mxincwd5.webp",
+      "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796973053/shah-software-agency/ems-mxincwd5.webp",
+      "w": 540,
+      "h": 1194
+    },
+    "gallery": [
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796973053/shah-software-agency/ems-mxincwd5.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796973053/shah-software-agency/ems-mxincwd5.webp",
+        "w": 540,
+        "h": 1194
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796973054/shah-software-agency/ems-mxincxnf.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796973054/shah-software-agency/ems-mxincxnf.webp",
+        "w": 540,
+        "h": 1194
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796973055/shah-software-agency/ems-mxincyhs.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796973055/shah-software-agency/ems-mxincyhs.webp",
+        "w": 540,
+        "h": 1194
+      }
+    ]
   },
   {
     "slug": "color-full",
@@ -508,8 +772,26 @@
     "overview": [
       "Production media suite combining an interactive live-streaming web experience with a data-rich back-office CMS for catalog and listener analytics."
     ],
-    "cover": null,
-    "gallery": []
+    "cover": {
+      "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796916682/shah-software-agency/video-music-suite-mxhpsobi.webp",
+      "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796916682/shah-software-agency/video-music-suite-mxhpsobi.webp",
+      "w": 1400,
+      "h": 639
+    },
+    "gallery": [
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796916682/shah-software-agency/video-music-suite-mxhpsobi.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796916682/shah-software-agency/video-music-suite-mxhpsobi.webp",
+        "w": 1400,
+        "h": 639
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796916683/shah-software-agency/video-music-suite-mxhpsq8q.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796916683/shah-software-agency/video-music-suite-mxhpsq8q.webp",
+        "w": 1400,
+        "h": 633
+      }
+    ]
   },
   {
     "slug": "memoire",
@@ -562,8 +844,32 @@
     "overview": [
       "Commercial real estate discovery marketplace and seller operations dashboard delivered for a private property client."
     ],
-    "cover": null,
-    "gallery": []
+    "cover": {
+      "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796917122/shah-software-agency/soft-market-mxhq23m0.webp",
+      "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796917122/shah-software-agency/soft-market-mxhq23m0.webp",
+      "w": 1400,
+      "h": 601
+    },
+    "gallery": [
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796917122/shah-software-agency/soft-market-mxhq23m0.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796917122/shah-software-agency/soft-market-mxhq23m0.webp",
+        "w": 1400,
+        "h": 601
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796917123/shah-software-agency/soft-market-mxhq25lm.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796917123/shah-software-agency/soft-market-mxhq25lm.webp",
+        "w": 1400,
+        "h": 600
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796917123/shah-software-agency/soft-market-mxhq266d.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796917123/shah-software-agency/soft-market-mxhq266d.webp",
+        "w": 1400,
+        "h": 601
+      }
+    ]
   },
   {
     "slug": "zuzi",
@@ -591,8 +897,32 @@
     "overview": [
       "International resale e-commerce platform built with full RTL localization, secure payments, and peer-to-peer messaging."
     ],
-    "cover": null,
-    "gallery": []
+    "cover": {
+      "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796916724/shah-software-agency/zuzi-mxhptlfg.webp",
+      "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796916724/shah-software-agency/zuzi-mxhptlfg.webp",
+      "w": 1400,
+      "h": 605
+    },
+    "gallery": [
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796916724/shah-software-agency/zuzi-mxhptlfg.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796916724/shah-software-agency/zuzi-mxhptlfg.webp",
+        "w": 1400,
+        "h": 605
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796916725/shah-software-agency/zuzi-mxhptmib.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796916725/shah-software-agency/zuzi-mxhptmib.webp",
+        "w": 1400,
+        "h": 604
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796916726/shah-software-agency/zuzi-mxhptnca.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796916726/shah-software-agency/zuzi-mxhptnca.webp",
+        "w": 1400,
+        "h": 603
+      }
+    ]
   },
   {
     "slug": "joinhpm",
@@ -618,8 +948,32 @@
     "overview": [
       "Designed and shipped the JoinHPM web platform with a clean interface, fast static delivery, and responsive UX."
     ],
-    "cover": null,
-    "gallery": []
+    "cover": {
+      "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796917083/shah-software-agency/joinhpm-mxhq18z0.webp",
+      "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796917083/shah-software-agency/joinhpm-mxhq18z0.webp",
+      "w": 1083,
+      "h": 699
+    },
+    "gallery": [
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796917083/shah-software-agency/joinhpm-mxhq18z0.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796917083/shah-software-agency/joinhpm-mxhq18z0.webp",
+        "w": 1083,
+        "h": 699
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796917084/shah-software-agency/joinhpm-mxhq1bc5.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796917084/shah-software-agency/joinhpm-mxhq1bc5.webp",
+        "w": 1038,
+        "h": 690
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796917085/shah-software-agency/joinhpm-mxhq1c3o.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796917085/shah-software-agency/joinhpm-mxhq1c3o.webp",
+        "w": 1038,
+        "h": 697
+      }
+    ]
   },
   {
     "slug": "luxevia",
@@ -645,8 +999,20 @@
     "overview": [
       "Built a refined, fast-loading digital storefront for Luxevia focused on visual clarity and seamless product discovery."
     ],
-    "cover": null,
-    "gallery": []
+    "cover": {
+      "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796916813/shah-software-agency/luxevia-mxhpvh2p.webp",
+      "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796916813/shah-software-agency/luxevia-mxhpvh2p.webp",
+      "w": 1400,
+      "h": 651
+    },
+    "gallery": [
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796916813/shah-software-agency/luxevia-mxhpvh2p.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796916813/shah-software-agency/luxevia-mxhpvh2p.webp",
+        "w": 1400,
+        "h": 651
+      }
+    ]
   },
   {
     "slug": "coffee-shop-bakery",
@@ -672,7 +1038,31 @@
     "overview": [
       "Delivered a modern hospitality website for a coffee shop and bakery with an inviting menu experience and fast static hosting."
     ],
-    "cover": null,
-    "gallery": []
+    "cover": {
+      "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796916932/shah-software-agency/coffee-shop-bakery-mxhpy2cl.webp",
+      "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796916932/shah-software-agency/coffee-shop-bakery-mxhpy2cl.webp",
+      "w": 1125,
+      "h": 691
+    },
+    "gallery": [
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796916932/shah-software-agency/coffee-shop-bakery-mxhpy2cl.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796916932/shah-software-agency/coffee-shop-bakery-mxhpy2cl.webp",
+        "w": 1125,
+        "h": 691
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796916933/shah-software-agency/coffee-shop-bakery-mxhpy358.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796916933/shah-software-agency/coffee-shop-bakery-mxhpy358.webp",
+        "w": 1102,
+        "h": 682
+      },
+      {
+        "src": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_1400/v1796916964/shah-software-agency/coffee-shop-bakery-mxhpyqu7.webp",
+        "sm": "https://res.cloudinary.com/dzclypj97/image/upload/f_auto,q_auto,w_640/v1796916964/shah-software-agency/coffee-shop-bakery-mxhpyqu7.webp",
+        "w": 1144,
+        "h": 685
+      }
+    ]
   }
 ]
