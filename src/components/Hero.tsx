@@ -24,7 +24,7 @@ export default function Hero() {
           <Reveal delay={0.05}>
             <h1 className="mt-7 text-[clamp(2.6rem,7vw,5.4rem)] leading-[0.98] font-semibold tracking-[-0.035em]">
               I build web & mobile products{" "}
-              <span className="serif text-accent italic">people actually use.</span>
+              <span className="serif text-accent">people actually use.</span>
             </h1>
           </Reveal>
           <Reveal delay={0.1}>

@@ -50,7 +50,7 @@ export default function Work() {
               label="Selected work"
               title={
                 <>
-                  Case studies, <span className="serif text-accent italic">screen by screen.</span>
+                  Case studies, <span className="serif text-accent">screen by screen.</span>
                 </>
               }
               sub={`${items.length} projects across marketplaces, dashboards and mobile apps.`}
@@ -196,7 +196,7 @@ function Card({ p, i, onEdit }: { p: Project; i: number; onEdit: () => void }) {
               </div>
               <div className="flex items-end justify-between gap-3">
                 <Link href={`/work/${p.slug}/`}>
-                  <span className="serif text-3xl text-accent italic">{p.title}</span>
+                  <span className="serif text-3xl text-accent">{p.title}</span>
                 </Link>
                 {IS_DEV && (
                   <button

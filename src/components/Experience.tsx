@@ -15,7 +15,7 @@ export default function Experience() {
               label="Experience"
               title={
                 <>
-                  Where I&apos;ve <span className="serif text-accent italic">shipped.</span>
+                  Where I&apos;ve <span className="serif text-accent">shipped.</span>
                 </>
               }
               sub="Remote teams in the US and Europe, a factory floor in Pakistan, and my own startup."
@@ -54,7 +54,7 @@ export default function Experience() {
             label="Toolkit"
             title={
               <>
-                The stack I <span className="serif text-accent italic">reach for.</span>
+                The stack I <span className="serif text-accent">reach for.</span>
               </>
             }
           />

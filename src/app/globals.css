@@ -24,7 +24,8 @@
   --color-accent-ink: var(--accent-ink);
 
   --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
-  --font-serif: "Instrument Serif", ui-serif, Georgia, serif;
+  --font-display: "Space Grotesk Variable", "Geist Variable", ui-sans-serif, sans-serif;
+  --font-serif: "Space Grotesk Variable", "Geist Variable", ui-sans-serif, sans-serif;
   --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
 }
 
@@ -57,10 +58,16 @@ body {
   text-transform: uppercase;
   color: var(--muted);
 }
+h1,
+h2,
+h3,
 .serif {
-  font-family: var(--font-serif);
-  font-weight: 400;
-  letter-spacing: -0.01em;
+  font-family: var(--font-display);
+  font-style: normal;
+  letter-spacing: -0.03em;
+}
+.serif {
+  font-weight: 700;
 }
 
 .btn {

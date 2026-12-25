@@ -13,7 +13,7 @@ export default function LiveApps() {
           label="In production"
           title={
             <>
-              Shipped and <span className="serif text-accent italic">live</span> today.
+              Shipped and <span className="serif text-accent">live</span> today.
             </>
           }
           sub="Real products with real users. Open them in the store or the browser."

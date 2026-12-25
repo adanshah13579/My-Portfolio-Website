@@ -19,7 +19,7 @@ export default function Contact() {
             <span className="text-accent">07</span> / Contact
           </p>
           <h2 id="contact-title" className="mt-4 max-w-3xl text-[clamp(2.2rem,5.5vw,4.4rem)] leading-[1] font-semibold tracking-[-0.035em]">
-            Have a product in mind? <span className="serif text-accent italic">Let&apos;s talk.</span>
+            Have a product in mind? <span className="serif text-accent">Let&apos;s talk.</span>
           </h2>
           <p className="mt-5 max-w-xl text-lg text-muted">WhatsApp is the fastest way to reach me. I usually reply within minutes.</p>
 

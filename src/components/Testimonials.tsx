@@ -33,7 +33,7 @@ export default function Testimonials() {
             label="Client reviews"
             title={
               <>
-                What clients <span className="serif text-accent italic">say.</span>
+                What clients <span className="serif text-accent">say.</span>
               </>
             }
             sub="Verified feedback from international clients across web, mobile and full-stack deliveries."

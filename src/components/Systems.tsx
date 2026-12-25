@@ -14,7 +14,7 @@ export default function Systems() {
           label="Under the hood"
           title={
             <>
-              Systems I architected <span className="serif text-accent italic">end to end.</span>
+              Systems I architected <span className="serif text-accent">end to end.</span>
             </>
           }
           sub="Source code lives in private client repositories under NDA. Here is what I built and how. Ask for a private walkthrough."
