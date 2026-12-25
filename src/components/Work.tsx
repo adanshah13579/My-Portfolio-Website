@@ -3,11 +3,11 @@
 import Link from "next/link";
 import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useState } from "react";
-import { categories } from "@/lib/profile";
+import { categories, profile, wa, WA_NUMBER } from "@/lib/profile";
 import { projects as initialProjects } from "@/lib/projects";
 import { inferLinkLabel, IS_DEV, STUDIO_API } from "@/lib/studio-client";
 import type { Project } from "@/lib/types";
-import { ArrowRight, ArrowUpRight, Edit, LinkIcon, Lock, Plus, Upload } from "./Icons";
+import { ArrowRight, ArrowUpRight, Edit, Figma, LinkIcon, Lock, Phone, Plus, Upload, WhatsApp } from "./Icons";
 import ProjectEditorModal from "./ProjectEditorModal";
 import SectionHead from "./SectionHead";
 
@@ -105,6 +105,33 @@ export default function Work({ heading = true }: { heading?: boolean }) {
                 </button>
               );
             })}
+          </div>
+        </div>
+
+        <div className="mt-8 flex flex-col items-start justify-between gap-4 rounded-2xl border border-line-strong bg-surface/80 p-5 sm:flex-row sm:items-center sm:px-6">
+          <div>
+            <p className="text-sm font-medium text-ink">
+              Want to see a full live demo of any converted website or app?
+            </p>
+            <p className="mt-1 text-xs text-muted">
+              Message on WhatsApp or call us directly — we&apos;ll walk you through the live build.
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+            <a
+              href={wa("Hi Shah Software Agency, I want to see a full live demo of one of your converted websites/apps.")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-accent min-h-10 px-4 text-xs"
+            >
+              <WhatsApp width={15} height={15} /> Message
+            </a>
+            <a
+              href={`tel:+${WA_NUMBER}`}
+              className="btn btn-ghost min-h-10 px-4 text-xs"
+            >
+              <Phone width={14} height={14} /> Call {profile.phone}
+            </a>
           </div>
         </div>
 
@@ -299,16 +326,31 @@ function Card({
                 >
                   {linkText} <ArrowUpRight width={13} height={13} />
                 </a>
-              ) : IS_DEV ? (
-                <button
-                  type="button"
-                  onClick={onEdit}
-                  className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-dashed border-line-strong px-3 py-1.5 text-xs text-muted transition-colors hover:border-accent hover:text-accent"
+              ) : null}
+
+              {p.figmaUrl ? (
+                <a
+                  href={p.figmaUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-line-strong bg-surface-2 px-3 py-1.5 text-xs font-medium text-ink transition-colors hover:border-accent hover:text-accent"
                 >
-                  <LinkIcon width={12} height={12} /> + Add Link
-                </button>
-              ) : (
-                <span className="font-mono text-xs text-muted">{p.kind}</span>
+                  <Figma width={12} height={12} /> Figma
+                </a>
+              ) : null}
+
+              {!p.link && !p.figmaUrl && (
+                IS_DEV ? (
+                  <button
+                    type="button"
+                    onClick={onEdit}
+                    className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-dashed border-line-strong px-3 py-1.5 text-xs text-muted transition-colors hover:border-accent hover:text-accent"
+                  >
+                    <LinkIcon width={12} height={12} /> + Add Link
+                  </button>
+                ) : (
+                  <span className="font-mono text-xs text-muted">{p.kind}</span>
+                )
               )}
             </div>
 

@@ -128,7 +128,8 @@
       "Location-aware multi-vendor commercial marketplace live on Google Play, connecting service providers, local merchants, and buyers across mobile and web admin interfaces."
     ],
     "cover": null,
-    "gallery": []
+    "gallery": [],
+    "figmaUrl": "https://www.figma.com/file/3QjtybThjZ8RJWEalt4YOT/MarketShaft"
   },
   {
     "slug": "savanna-lodge",
@@ -158,7 +159,8 @@
       "Luxury hospitality booking and editorial content platform built for an international safari lodge client, pairing fast server-side rendering with effortless headless content management."
     ],
     "cover": null,
-    "gallery": []
+    "gallery": [],
+    "figmaUrl": "https://www.figma.com/file/W8mfNeQArfWn6nx88t0k3v/Savanna-Lodge-Website-Design"
   },
   {
     "slug": "deals-off-market",
@@ -189,7 +191,8 @@
       "Live off-market real estate marketplace enabling institutional investors, brokers, and property sellers to evaluate unlisted assets, receive territory alerts, and export valuation brochures."
     ],
     "cover": null,
-    "gallery": []
+    "gallery": [],
+    "figmaUrl": "https://www.figma.com/file/KVRPLko5sLvcgtnnIAsUH4/Off-Market-Deals-UI-Ux"
   },
   {
     "slug": "housemade",
@@ -220,7 +223,8 @@
       "Multi-role home management and property maintenance platform unifying homeowners, real estate representatives, and on-demand service providers."
     ],
     "cover": null,
-    "gallery": []
+    "gallery": [],
+    "figmaUrl": "https://www.figma.com/file/Q5Xi9tFL9nS20y4qdfLMBP/Real-Estate-website-House-Made-Main-file"
   },
   {
     "slug": "netizens-choice",
@@ -311,7 +315,8 @@
       "End-to-end live automotive auction platform uniting vehicle sellers, real-time web and mobile bidders, and back-office auction administrators."
     ],
     "cover": null,
-    "gallery": []
+    "gallery": [],
+    "figmaUrl": "https://www.figma.com/file/z7jiDOedQmlMOwBTzdaZa0/Drivebids"
   },
   {
     "slug": "thinkerth",
@@ -427,7 +432,8 @@
       "Full-stack camper van rental ecosystem combining vehicle commerce, structured handover compliance, social community features, and administrative fleet oversight."
     ],
     "cover": null,
-    "gallery": []
+    "gallery": [],
+    "figmaUrl": "https://www.figma.com/file/0949iUD5WraMmsVyQ75PN9/Camper-doooly"
   },
   {
     "slug": "ems",
@@ -454,7 +460,8 @@
       "Geo-aware cross-platform mobile booking system connecting customers with nearby emergency and maintenance technicians in real time."
     ],
     "cover": null,
-    "gallery": []
+    "gallery": [],
+    "figmaUrl": "https://www.figma.com/file/kaIRiUEITsfqZbkgfi0ZJK/Arabic-EMS"
   },
   {
     "slug": "color-full",
@@ -619,7 +626,8 @@
       "Designed and shipped the JoinHPM web platform with a clean interface, fast static delivery, and responsive UX."
     ],
     "cover": null,
-    "gallery": []
+    "gallery": [],
+    "figmaUrl": "https://www.figma.com/file/0VfR4SDzqKmg0gjuG2C3Ee/HPM"
   },
   {
     "slug": "luxevia",
@@ -671,6 +679,278 @@
     ],
     "overview": [
       "Delivered a modern hospitality website for a coffee shop and bakery with an inviting menu experience and fast static hosting."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "vendors-activities-app",
+    "title": "Vendors & Activities App",
+    "subtitle": "Class booking, child enrolment & payment mobile app",
+    "category": "mobile",
+    "kind": "Figma to Code Delivery",
+    "status": "Figma to Code",
+    "link": "",
+    "linkLabel": "",
+    "figmaUrl": "https://www.figma.com/file/iE8f5sV7Z97TOpRTrNUmrK/App-UI-Roll-Out-Client-File",
+    "stack": [
+      "React Native",
+      "TypeScript",
+      "Figma to Code"
+    ],
+    "summary": "Mobile application converted pixel-for-pixel from client Figma specs covering child registration, class booking, calendar views, attendance tracking, and payment flows.",
+    "features": [
+      "Complete sign-up, child profile registration, and class enrolment workflows",
+      "Interactive calendar view, vendor/activity discovery, and smart filtering",
+      "Attendance tracking, push notifications, and integrated payment checkout screens"
+    ],
+    "overview": [
+      "Converted from the client Figma design system into a responsive mobile experience enabling parents to discover vendors, book activities, manage attendance, and complete payments seamlessly."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "social-community-client-app",
+    "title": "Social Community App",
+    "subtitle": "Mobile social posting & profile platform",
+    "category": "mobile",
+    "kind": "Figma to Code Delivery",
+    "status": "Figma to Code",
+    "link": "",
+    "linkLabel": "",
+    "figmaUrl": "https://www.figma.com/file/GNx8dudgbZUxHIwRlDuicj/j675720-client-2",
+    "stack": [
+      "React Native",
+      "TypeScript",
+      "Figma to Code"
+    ],
+    "summary": "Mobile social networking app converted from Figma featuring onboarding splash screens, authentication, guided profile setup, and community posting.",
+    "features": [
+      "Multi-step splash, login, sign-up, and confirmation flows",
+      "Guided user profile setup and account personalization screens",
+      "Interactive community post creation and feed layout"
+    ],
+    "overview": [
+      "Pixel-accurate mobile frontend translated from client Figma specifications with smooth onboarding, authentication, and social posting experiences."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "trip-planner-app",
+    "title": "Trip App",
+    "subtitle": "Mobile travel planning & live trip companion",
+    "category": "mobile",
+    "kind": "Figma to Code Delivery",
+    "status": "Figma to Code",
+    "link": "",
+    "linkLabel": "",
+    "figmaUrl": "https://www.figma.com/file/aSgunq44yY69GYUJI12Jhv/Trip-app",
+    "stack": [
+      "React Native",
+      "TypeScript",
+      "Figma to Code"
+    ],
+    "summary": "Travel planning mobile application converted from Figma with onboarding, authentication, trip itinerary builder, and active trip tracking screens.",
+    "features": [
+      "Clean onboarding and authentication user journey",
+      "Interactive trip planning dashboard and destination home feed",
+      "Start-trip flow for managing itineraries on the go"
+    ],
+    "overview": [
+      "Designed in Figma and engineered into a mobile travel companion app that streamlines trip planning, discovery, and active journey tracking."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "bilingual-news-ads-portal",
+    "title": "Bilingual News & Ads Portal",
+    "subtitle": "English & Urdu media platform with desktop ads",
+    "category": "web",
+    "kind": "Figma to Code Delivery",
+    "status": "Figma to Code",
+    "link": "",
+    "linkLabel": "",
+    "figmaUrl": "https://www.figma.com/file/KTP99WJaWBTnhKUj0cBKOd/Desktop-Ads",
+    "stack": [
+      "React",
+      "Tailwind CSS",
+      "RTL / Urdu UI",
+      "Figma to Code"
+    ],
+    "summary": "Desktop media and news web application converted from Figma supporting both English and Urdu (RTL) editorial layouts, image viewer, and structured ad slots.",
+    "features": [
+      "Bilingual English and Urdu (RTL) article reading experience",
+      "Dedicated news feed, image search, and full-screen image viewer",
+      "Responsive desktop ad placement zones matching exact Figma grids"
+    ],
+    "overview": [
+      "Translated from Ayzenn Technologies Figma designs into a responsive web news portal with seamless English/Urdu typography and monetization ad slots."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "restaurant-food-app",
+    "title": "Restaurant Food App",
+    "subtitle": "Mobile dining, menu & food ordering app",
+    "category": "mobile",
+    "kind": "Figma to Code Delivery",
+    "status": "Figma to Code",
+    "link": "",
+    "linkLabel": "",
+    "figmaUrl": "https://www.figma.com/file/3osvaeYq1KWO9uK7Jog4jh/Restaurant-food-app",
+    "stack": [
+      "React Native",
+      "TypeScript",
+      "Figma to Code"
+    ],
+    "summary": "Restaurant discovery and mobile food ordering application engineered directly from Figma UI/UX designs.",
+    "features": [
+      "Visual menu browsing with dish details and categories",
+      "Streamlined cart and mobile order checkout experience",
+      "Responsive mobile components matching Figma design tokens"
+    ],
+    "overview": [
+      "Mobile restaurant ordering interface converted from Figma into clean, reusable frontend components optimized for fast browsing and ordering."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "ime-app",
+    "title": "IME App",
+    "subtitle": "Client mobile application UI implementation",
+    "category": "mobile",
+    "kind": "Figma to Code Delivery",
+    "status": "Figma to Code",
+    "link": "",
+    "linkLabel": "",
+    "figmaUrl": "https://www.figma.com/file/xGOGFiRWiRiQBuml6vvWGF/IME-App",
+    "stack": [
+      "React Native",
+      "TypeScript",
+      "Figma to Code"
+    ],
+    "summary": "Production mobile UI converted from client Figma specifications with consistent typography, spacing, and responsive layouts.",
+    "features": [
+      "Pixel-accurate implementation of client Figma screens",
+      "Modular component architecture for scalable feature rollout",
+      "Smooth mobile navigation and responsive screen states"
+    ],
+    "overview": [
+      "Built from client Figma designs into a clean mobile application frontend focused on usability and visual fidelity."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "event-service-provider-app",
+    "title": "Event Service Provider App",
+    "subtitle": "Event planning & vendor booking mobile app",
+    "category": "marketplace",
+    "kind": "Figma to Code Delivery",
+    "status": "Figma to Code",
+    "link": "",
+    "linkLabel": "",
+    "figmaUrl": "https://www.figma.com/file/6dwrKhOcwU7WcHr2xgPecP/Event-service-provider-app",
+    "stack": [
+      "React Native",
+      "TypeScript",
+      "Figma to Code"
+    ],
+    "summary": "Event services marketplace mobile app converted from Figma connecting event organizers with service providers and booking workflows.",
+    "features": [
+      "Service provider directory and category-based event discovery",
+      "Booking request, scheduling, and provider profile views",
+      "Responsive mobile UI built faithfully from Figma designs"
+    ],
+    "overview": [
+      "Converted from Figma into a mobile event services platform enabling users to discover, compare, and book event vendors."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "erp-ui-dashboard",
+    "title": "ERP UI Dashboard",
+    "subtitle": "Enterprise resource planning web interface",
+    "category": "admin",
+    "kind": "Figma to Code Delivery",
+    "status": "Figma to Code",
+    "link": "",
+    "linkLabel": "",
+    "figmaUrl": "https://www.figma.com/file/OmdCmlxi9dMuMEkpa6CUOE/ERP-UI-design-Community",
+    "stack": [
+      "React",
+      "Next.js",
+      "Tailwind CSS",
+      "Figma to Code"
+    ],
+    "summary": "Modular ERP web dashboard converted from Figma featuring structured navigation, operational KPIs, and data management tables.",
+    "features": [
+      "Clean enterprise dashboard layout with KPI summary cards",
+      "Structured sidebar navigation and multi-module workspace views",
+      "Responsive data tables and form workflows"
+    ],
+    "overview": [
+      "Enterprise resource planning interface translated from Figma into a fast, responsive web dashboard."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "food-delivery-app-ui",
+    "title": "Food Delivery App",
+    "subtitle": "On-demand food delivery mobile UI",
+    "category": "mobile",
+    "kind": "Figma to Code Delivery",
+    "status": "Figma to Code",
+    "link": "",
+    "linkLabel": "",
+    "figmaUrl": "https://www.figma.com/file/PPFvjKM1uR80nP5XoqPECA/Food-Delivery-App-Community",
+    "stack": [
+      "React Native",
+      "TypeScript",
+      "Figma to Code"
+    ],
+    "summary": "On-demand food delivery mobile experience converted from Figma with restaurant feeds, item customization, and order tracking UI.",
+    "features": [
+      "Category filters, featured restaurants, and dish detail cards",
+      "Cart management and streamlined checkout flow",
+      "Order status and delivery tracking interface"
+    ],
+    "overview": [
+      "Translated from Figma into a polished mobile food delivery UI with reusable components and smooth navigation."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "online-course-landing-page",
+    "title": "Online Course Landing Page",
+    "subtitle": "EdTech course showcase & conversion landing page",
+    "category": "web",
+    "kind": "Figma to Code Delivery",
+    "status": "Figma to Code",
+    "link": "",
+    "linkLabel": "",
+    "figmaUrl": "https://www.figma.com/file/qUr0iOmSsAej3GaW761eMi/Online-Course-Landing-Page",
+    "stack": [
+      "Next.js",
+      "Tailwind CSS",
+      "Figma to Code"
+    ],
+    "summary": "High-converting online course landing page converted from Figma featuring curriculum highlights, instructor bio, testimonials, and enrolment CTAs.",
+    "features": [
+      "Responsive hero section, course curriculum breakdown, and pricing tiers",
+      "Student testimonials and FAQ accordion sections",
+      "Mobile-first layout faithful to Figma typography and spacing"
+    ],
+    "overview": [
+      "Converted from Figma into a fast, responsive web landing page designed to showcase online courses and drive student enrolments."
     ],
     "cover": null,
     "gallery": []

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { wa } from "@/lib/profile";
+import { profile, wa, WA_NUMBER } from "@/lib/profile";
 import { inferLinkLabel, IS_DEV } from "@/lib/studio-client";
 import type { Project } from "@/lib/types";
 import Gallery from "./Gallery";
@@ -12,7 +12,9 @@ import {
   ArrowRight,
   ArrowUpRight,
   Edit,
+  Figma,
   LinkIcon,
+  Phone,
   Upload,
   WhatsApp,
 } from "./Icons";
@@ -83,7 +85,18 @@ export default function CaseStudyView({
                 >
                   Open {linkText} <ArrowUpRight />
                 </a>
-              ) : IS_DEV ? (
+              ) : null}
+              {p.figmaUrl ? (
+                <a
+                  href={p.figmaUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-ghost"
+                >
+                  <Figma width={16} height={16} /> Figma Design <ArrowUpRight />
+                </a>
+              ) : null}
+              {!p.link && !p.figmaUrl && IS_DEV ? (
                 <button
                   type="button"
                   onClick={() => setEditing(true)}
@@ -186,15 +199,29 @@ export default function CaseStudyView({
                 </li>
               ))}
             </ul>
-            {p.link && (
-              <a
-                href={p.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-ghost mt-8"
-              >
-                Visit {linkText} <ArrowUpRight />
-              </a>
+            {(p.link || p.figmaUrl) && (
+              <div className="mt-8 flex flex-wrap gap-3">
+                {p.link && (
+                  <a
+                    href={p.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn btn-ghost"
+                  >
+                    Visit {linkText} <ArrowUpRight />
+                  </a>
+                )}
+                {p.figmaUrl && (
+                  <a
+                    href={p.figmaUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn btn-ghost"
+                  >
+                    <Figma width={16} height={16} /> Figma Design <ArrowUpRight />
+                  </a>
+                )}
+              </div>
             )}
           </Reveal>
         </div>
@@ -230,19 +257,32 @@ export default function CaseStudyView({
 
         <Reveal className="mt-20 grid gap-5 md:grid-cols-2">
           <div className="card flex flex-col justify-between gap-6 p-8">
-            <p className="text-2xl font-semibold tracking-tight">
-              Need a system like {p.title}?
-            </p>
-            <a
-              href={wa(
-                `Hi Shah Software Agency, we saw ${p.title} and want to discuss building a similar product.`
-              )}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-accent self-start"
-            >
-              <WhatsApp /> Discuss on WhatsApp
-            </a>
+            <div>
+              <p className="text-2xl font-semibold tracking-tight">
+                Want to see a full live demo of {p.title}?
+              </p>
+              <p className="mt-2 text-sm text-muted">
+                Message on WhatsApp or call us directly to see the full converted website or app in action.
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center gap-3">
+              <a
+                href={wa(
+                  `Hi Shah Software Agency, we saw ${p.title} and want to see a full live demo.`
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-accent"
+              >
+                <WhatsApp /> Message
+              </a>
+              <a
+                href={`tel:+${WA_NUMBER}`}
+                className="btn btn-ghost"
+              >
+                <Phone width={16} height={16} /> Call {profile.phone}
+              </a>
+            </div>
           </div>
           <Link
             href={`/work/${nextProject.slug}/`}
