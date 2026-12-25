@@ -633,9 +633,9 @@
     "subtitle": "RV fleet rental, digital handover & admin platform",
     "category": "marketplace",
     "kind": "Client Platform",
-    "status": "Deployed System",
-    "link": "",
-    "linkLabel": "",
+    "status": "Live Website",
+    "link": "https://camper-dolly.netlify.app/",
+    "linkLabel": "camper-dolly.netlify.app",
     "stack": [
       "React",
       "Material UI",
