@@ -12,7 +12,7 @@ import {
   saveProjectToStudio,
 } from "@/lib/studio-client";
 import type { Category, Img, Project } from "@/lib/types";
-import { Close, LinkIcon, Trash, Upload } from "./Icons";
+import { Close, Figma, LinkIcon, Trash, Upload } from "./Icons";
 
 type Props = {
   project: Project | null;
@@ -36,6 +36,7 @@ const EMPTY_PROJECT: Project = {
   gallery: [],
   link: "",
   linkLabel: "",
+  figmaUrl: "",
 };
 
 export default function ProjectEditorModal({
@@ -53,6 +54,7 @@ export default function ProjectEditorModal({
   const [status, setStatus] = useState(base.status);
   const [link, setLink] = useState(base.link ?? "");
   const [linkLabel, setLinkLabel] = useState(base.linkLabel ?? "");
+  const [figmaUrl, setFigmaUrl] = useState(base.figmaUrl ?? "");
   const [summary, setSummary] = useState(base.summary);
   const [stackInput, setStackInput] = useState(base.stack.join(", "));
   const [featuresInput, setFeaturesInput] = useState(base.features.join("\n"));
@@ -197,6 +199,12 @@ export default function ProjectEditorModal({
           ? `https://${trimmedLink}`
           : trimmedLink;
 
+      const trimmedFigma = figmaUrl.trim();
+      const normalizedFigma =
+        trimmedFigma && !/^https?:\/\//i.test(trimmedFigma)
+          ? `https://${trimmedFigma}`
+          : trimmedFigma;
+
       const parsedStack = stackInput
         .split(",")
         .map((s) => s.trim())
@@ -230,6 +238,7 @@ export default function ProjectEditorModal({
         linkLabel: normalizedLink
           ? inferLinkLabel(normalizedLink, linkLabel)
           : "",
+        figmaUrl: normalizedFigma,
         summary:
           summary.trim() ||
           `${title.trim()} engineered and delivered by Shah Software Agency.`,
@@ -350,6 +359,22 @@ export default function ProjectEditorModal({
                 className="w-full rounded-xl border border-line bg-bg px-3 py-2.5 text-sm text-ink placeholder:text-muted/60 focus:border-accent focus:outline-none"
               />
             </div>
+          </div>
+
+          {/* 1B. OPTIONAL FIGMA DESIGN LINK */}
+          <div>
+            <label htmlFor="proj-figma" className="flex items-center gap-2 text-sm font-medium">
+              <Figma width={15} height={15} className="text-accent" />
+              Figma Design Link <span className="text-xs font-normal text-muted">(optional — Figma file URL)</span>
+            </label>
+            <input
+              id="proj-figma"
+              type="text"
+              value={figmaUrl}
+              onChange={(e) => setFigmaUrl(e.target.value)}
+              placeholder="https://www.figma.com/file/..."
+              className="mt-2 w-full rounded-xl border border-line-strong bg-bg px-3.5 py-2.5 text-sm text-ink placeholder:text-muted/60 focus:border-accent focus:outline-none"
+            />
           </div>
 
           {/* 2. CLOUDINARY UPLOAD + DIRECT URL */}

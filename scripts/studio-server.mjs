@@ -364,6 +364,7 @@ export function startStudioServer() {
           slug,
           link: incoming.link ? String(incoming.link).trim() : "",
           linkLabel: incoming.linkLabel ? String(incoming.linkLabel).trim() : "",
+          figmaUrl: incoming.figmaUrl ? String(incoming.figmaUrl).trim() : "",
           cover:
             incoming.cover ||
             (incoming.gallery && incoming.gallery[0]) ||

@@ -18,4 +18,5 @@ export type Project = {
   video?: string;
   link?: string;
   linkLabel?: string;
+  figmaUrl?: string;
 };

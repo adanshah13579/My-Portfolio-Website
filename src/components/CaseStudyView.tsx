@@ -3,11 +3,11 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { wa } from "@/lib/profile";
+import { profile, wa, WA_NUMBER } from "@/lib/profile";
 import { inferLinkLabel, IS_DEV } from "@/lib/studio-client";
 import type { Project } from "@/lib/types";
 import Gallery from "./Gallery";
-import { ArrowLeft, ArrowRight, ArrowUpRight, Edit, LinkIcon, Upload, WhatsApp } from "./Icons";
+import { ArrowLeft, ArrowRight, ArrowUpRight, Edit, Figma, LinkIcon, Phone, Upload, WhatsApp } from "./Icons";
 import Pic from "./Pic";
 import ProjectEditorModal from "./ProjectEditorModal";
 import Reveal from "./Reveal";
@@ -49,15 +49,23 @@ export default function CaseStudyView({
           <p className="label mt-10">{p.subtitle}</p>
           <div className="mt-3 flex flex-wrap items-end justify-between gap-6">
             <h1 className="text-[clamp(2.8rem,8vw,5.4rem)] leading-[0.95] font-semibold tracking-[-0.04em]">{p.title}</h1>
-            {p.link ? (
-              <a href={p.link} target="_blank" rel="noopener noreferrer" className="btn btn-accent">
-                Open {linkText} <ArrowUpRight />
-              </a>
-            ) : IS_DEV ? (
-              <button type="button" onClick={() => setEditing(true)} className="btn btn-ghost">
-                <LinkIcon width={16} height={16} /> + Add Link
-              </button>
-            ) : null}
+            <div className="flex flex-wrap items-center gap-3">
+              {p.link ? (
+                <a href={p.link} target="_blank" rel="noopener noreferrer" className="btn btn-accent">
+                  Open {linkText} <ArrowUpRight />
+                </a>
+              ) : null}
+              {p.figmaUrl ? (
+                <a href={p.figmaUrl} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
+                  <Figma width={16} height={16} /> Figma Design <ArrowUpRight />
+                </a>
+              ) : null}
+              {!p.link && !p.figmaUrl && IS_DEV ? (
+                <button type="button" onClick={() => setEditing(true)} className="btn btn-ghost">
+                  <LinkIcon width={16} height={16} /> + Add Link
+                </button>
+              ) : null}
+            </div>
           </div>
           <p className="mt-6 max-w-2xl text-xl leading-relaxed text-muted">{p.summary}</p>
         </Reveal>
@@ -122,10 +130,19 @@ export default function CaseStudyView({
                 <li key={s} className="chip text-ink">{s}</li>
               ))}
             </ul>
-            {p.link && (
-              <a href={p.link} target="_blank" rel="noopener noreferrer" className="btn btn-ghost mt-8">
-                View project <ArrowUpRight />
-              </a>
+            {(p.link || p.figmaUrl) && (
+              <div className="mt-8 flex flex-wrap gap-3">
+                {p.link && (
+                  <a href={p.link} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
+                    View project <ArrowUpRight />
+                  </a>
+                )}
+                {p.figmaUrl && (
+                  <a href={p.figmaUrl} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
+                    <Figma width={16} height={16} /> Figma Design <ArrowUpRight />
+                  </a>
+                )}
+              </div>
             )}
           </Reveal>
         </div>
@@ -150,10 +167,18 @@ export default function CaseStudyView({
 
         <Reveal className="mt-24 grid gap-5 md:grid-cols-2">
           <div className="card flex flex-col justify-between gap-6 p-8">
-            <p className="text-2xl font-semibold tracking-tight">Want something like {p.title}?</p>
-            <a href={wa(`Hi Adan, I saw ${p.title} on your portfolio and want to discuss a similar project.`)} target="_blank" rel="noopener noreferrer" className="btn btn-accent self-start">
-              <WhatsApp /> Talk on WhatsApp
-            </a>
+            <div>
+              <p className="text-2xl font-semibold tracking-tight">Want to see a full live demo of {p.title}?</p>
+              <p className="mt-2 text-sm text-muted">Message on WhatsApp or call directly to see the full converted website or app in action.</p>
+            </div>
+            <div className="flex flex-wrap items-center gap-3">
+              <a href={wa(`Hi Adan, I saw ${p.title} on your portfolio and want to see a full demo.`)} target="_blank" rel="noopener noreferrer" className="btn btn-accent">
+                <WhatsApp /> Message
+              </a>
+              <a href={`tel:+${WA_NUMBER}`} className="btn btn-ghost">
+                <Phone width={16} height={16} /> Call {profile.phone}
+              </a>
+            </div>
           </div>
           <Link href={`/work/${nextProject.slug}/`} className="group card flex flex-col justify-between gap-6 p-8 transition-colors hover:border-line-strong">
             <p className="label">Next project</p>
