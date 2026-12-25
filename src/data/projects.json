@@ -411,9 +411,9 @@
     "subtitle": "RV fleet rental, digital handover & admin platform",
     "category": "marketplace",
     "kind": "Client Platform",
-    "status": "Deployed System",
-    "link": "",
-    "linkLabel": "",
+    "status": "Live Website",
+    "link": "https://camper-dolly.netlify.app/",
+    "linkLabel": "camper-dolly.netlify.app",
     "stack": [
       "React",
       "Material UI",
@@ -679,6 +679,33 @@
     ],
     "overview": [
       "Delivered a modern hospitality website for a coffee shop and bakery with an inviting menu experience and fast static hosting."
+    ],
+    "cover": null,
+    "gallery": []
+  },
+  {
+    "slug": "royal-marquee",
+    "title": "Royal Marquee",
+    "subtitle": "Luxury wedding marquee & event venue booking website",
+    "category": "web",
+    "kind": "Client Website",
+    "status": "Live Website",
+    "link": "https://royal-marquee-sample.netlify.app/",
+    "linkLabel": "royal-marquee-sample.netlify.app",
+    "stack": [
+      "Next.js",
+      "React",
+      "Tailwind CSS",
+      "Responsive UI"
+    ],
+    "summary": "Elegant luxury marquee and event venue website featuring event packages, gallery showcases, venue highlights, and direct booking inquiries.",
+    "features": [
+      "Premium luxury venue presentation with responsive gallery and package showcases",
+      "Streamlined event booking and direct client inquiry experience",
+      "Fast static delivery tuned for mobile guests and event planners"
+    ],
+    "overview": [
+      "Designed and delivered by Shah Software Agency for a luxury wedding marquee and banquet venue, combining refined visual hierarchy with fast mobile-first booking inquiries."
     ],
     "cover": null,
     "gallery": []
